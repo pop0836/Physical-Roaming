@@ -1,0 +1,1895 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#077e70">
+<title>物理漫游 · 人教版八年级上册</title>
+<noscript><style>body>:not(noscript){display:none!important}</style></noscript>
+<style>:root{--ink:#172f38;--text:#445962;--muted:#637982;--green:#008575;--pale:#e5f6f1;--line:#e3ebe9;--shadow:0 3px 9px #173e381f,0 1px 3px #173e3809;--r:19px;--font:"Microsoft YaHei UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;--math:"Cambria Math",Cambria,"Times New Roman",var(--font)}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f8f7;color:var(--ink);font:15px/1.6 var(--font);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}h2,h3,.sectionTitle,.top,.brand,.tools,button,aside h2,.tabRow,.btabs,.stageBar,#chapterNo,#hint,footer,.cHead,.qhead{display:flex;align-items:center}
+h2{font-size:18px;gap:10px}h3{font-size:17px;gap:9px}button,input{font:inherit}
+button{border:0;color:inherit;background:none;cursor:pointer;padding:0;gap:7px;justify-content:center;transition:background .16s,color .16s,box-shadow .16s;line-height:1.5}
+button:disabled{cursor:default;opacity:.45}button:not(:disabled):hover{color:var(--green)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ecac3a;outline-offset:2px}
+button svg,i svg{vertical-align:middle;flex:none;display:block}i[data-i]{font-style:normal;display:inline-flex}
+.icon{color:#536972;width:36px;height:36px;flex:none;border-radius:10px}.icon:hover,#reset:hover{background:#eef7f4}
+.wrap{width:min(92%,1344px);margin:0 auto}
+header{background:white;border-bottom:1px solid #e3ece8}
+.top{height:74px;gap:22px}
+.brand{gap:10px;font-weight:800;font-size:24px;letter-spacing:.5px;color:#113a3d;white-space:nowrap}
+.edition{padding-left:22px;border-left:1px solid #dce6e4;color:#5c7177;line-height:22px;font-weight:500}.edition b{margin:0 3px}
+.tools{margin-left:auto;gap:24px;font-size:14px}
+#search{background:#f5f8f8;border:1px solid #e4ebea;color:#74868c;justify-content:flex-start;padding:0 11px 0 14px;gap:9px;border-radius:12px;height:39px;width:clamp(175px,18vw,250px)}
+#search:hover{border-color:#9bcfc4}
+kbd{margin-left:auto;font:12px/20px Arial;color:#73858a;border-radius:5px;padding:0 5px;background:#fff;border:1px solid #dde6e4}
+#saved{font-weight:600;gap:8px;color:#39505a}#saved:hover{color:var(--green)}
+#menu,#closeMenu{display:none}
+.shell{display:grid;grid-template-columns:clamp(220px,18vw,260px) minmax(0,1fr);gap:24px;align-items:start;padding:24px 0}
+aside,.panel{background:#fff;box-shadow:0 3px 12px #21403805,0 1px 3px #21403806;border:1px solid #e2ebe8;border-radius:var(--r)}
+aside{padding:22px 14px 0;position:sticky;top:14px}
+aside h2{padding:0 10px 17px}aside h2 i,h3 i,#ref i{color:var(--green)}
+#chapters{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
+.chapter{padding:12px 11px;border-radius:13px;gap:13px;justify-content:start;text-align:left;width:100%;position:relative}
+.chapter .art{width:45px;height:45px;border-radius:13px;display:grid;place-items:center;flex:none}
+.chapter .art svg{width:36px;height:36px}
+.chapter .info{display:grid;gap:2px;font-size:16px;font-weight:650;white-space:nowrap}
+.chapter small{font-size:12px;color:var(--muted);font-weight:500;letter-spacing:.5px}
+.chapter>svg{margin-left:auto;color:#9aadaa}
+.chapter:hover{background:#f3f8f6}.chapter.active{background:#e1f6ee;color:#007d68}.chapter.active small,.chapter.active>svg{color:#008978}.active .art{background:#c5efe2!important}
+#progress{border-top:1px solid var(--line);margin:21px 10px 0;padding:20px 0 25px;font-size:14px;color:#415a5c}
+#progress b{font-size:13px;color:var(--green)}.track{border-radius:7px;height:7px;overflow:hidden;background:#eaf1ef;margin-top:12px}.track div{background:#20b595;border-radius:inherit;height:100%;transition:width .4s}
+main{display:grid;gap:19px;min-width:0}main>*{min-width:0}
+#hero{position:relative;isolation:isolate;overflow:hidden;border-radius:var(--r);background:#dff5ef;height:156px;display:flex;align-items:center}
+#scenery{position:absolute;inset:0;z-index:-1;background:linear-gradient(102deg,#def6ef,#c8f1ee)}
+#scenery svg{width:100%;height:100%;display:block}
+.heroText{padding:0 30px}
+#chapterNo{color:#307b71;gap:8px;font-size:13px}
+#chapterNo span{color:#fff;background:#0c907c;font-weight:600;letter-spacing:1px;font-size:13px;padding:2px 11px;border-radius:7px;margin-right:5px}
+h1{font-size:34px;line-height:1.34;margin:9px 0 6px;letter-spacing:1px;color:#103e3d}
+#goal{color:#355e60;font-size:15px}
+.tabRow,.sectionTitle,.stageBar,footer,.cHead,.qhead{justify-content:space-between}
+.tabRow{min-height:65px;padding:0 25px;gap:12px;border-bottom:1px solid var(--line)}
+#tabs,.btabs{display:flex;gap:clamp(20px,2.2vw,38px);flex-wrap:wrap}
+#tabs button,.btabs button{height:64px;position:relative;font-weight:600;font-size:16px;color:#597077;white-space:nowrap}
+#tabs button b{font:600 .99em Arial}
+#tabs button.active,.btabs button.active,#tabs button:hover,.btabs button:hover{color:var(--green)}
+#tabs .active:after,.btabs .active:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:3px;background:#009d86;border-radius:4px 4px 0 0}
+#tabs.many{column-gap:19px}#tabs.many button{font-size:14px}
+#star.on{color:#e79b1c}#star.on svg{fill:#ffda78}
+#lab{display:grid;grid-template-columns:minmax(0,1fr) clamp(278px,23vw,330px);gap:clamp(20px,2vw,32px);padding:22px 25px 24px 22px}
+.stage{border:1px solid #dcebe7;border-radius:15px;position:relative;overflow:hidden;background-color:#f7fbfa;background-image:radial-gradient(#cedfdb 1px,transparent 1.1px);background-size:18px 18px;background-position:center;min-height:clamp(414px,33vw,500px);display:flex;flex-direction:column;isolation:isolate}
+#mode{position:absolute;top:14px;left:14px;display:flex;gap:2px;z-index:2;background:#fff;border:1px solid #dfebe7;box-shadow:0 2px 4px #24363305;border-radius:10px;padding:3px}
+#mode:empty{display:none}
+#mode button{border-radius:7px;font-size:13px;padding:5px 12px;color:#526970;font-weight:500}#mode button.active{color:#007e6d;background:#dff5ee;font-weight:650}
+#zoom{position:absolute;top:14px;right:14px;z-index:2;background:#fff;border:1px solid #dfeae7;box-shadow:0 2px 4px #24363305}
+#drawing{position:relative;margin:30px 4px 0;flex:1}
+#graph{position:absolute;width:100%;height:100%;inset:0;display:block;overflow:visible;user-select:none}
+#graph [data-drag]{cursor:grab;touch-action:none}#graph [data-drag]:active,.dragging{cursor:grabbing}
+#graph text{pointer-events:none}
+.stageBar{padding:10px 15px 15px;gap:8px;z-index:1}
+#play{border-radius:11px;background:#008977;color:#fff;padding:10px 17px;font-size:14px;font-weight:600;box-shadow:0 3px 6px #00897722;white-space:nowrap}
+#play:hover{background:#006f60;box-shadow:0 3px 9px #00897745}
+#hint{color:#617a7c;gap:6px;font-size:13px;line-height:1.5}
+.side{padding:5px 1px 0;display:flex;flex-direction:column}
+#reset{font-size:13px;color:#5e737b;border-radius:7px;padding:4px 7px}
+#controls{display:grid;gap:18px;margin:21px 0 24px}
+.cHead{font-size:14px;font-weight:500;gap:8px}.cHead>span{display:flex;align-items:center;gap:8px}
+.cHead em{color:var(--color);font:italic 600 19px var(--math)}.cHead output{font:600 16px/29px Arial,var(--font);border-radius:8px;color:var(--deep);background:var(--tint);min-width:48px;text-align:center;padding:0 8px}
+input[type=range]{display:block;width:100%;margin:8px 0 0;height:19px;border:none;appearance:none;font-size:14px;cursor:pointer;background:linear-gradient(to right,var(--color) var(--pct),#e7eeee var(--pct)) center/100% 6px no-repeat;border-radius:12px;padding:0}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:18px;height:18px;background:#fff;border:4px solid var(--color);box-shadow:0 1px 4px #15415329;border-radius:50%}
+input[type=range]::-moz-range-thumb{width:11px;height:11px;background:white;border:4px solid var(--color);border-radius:50%}
+#fact{border-top:1px solid var(--line);padding-top:19px}
+#fact h3 i{color:#ed9d20}#fact h3 i svg{fill:#ffedb4}
+#rule{font-size:15px;line-height:1.85;margin:11px 0 15px;color:#415862;text-align:justify}
+.formula{display:grid;text-align:center;border-radius:13px;background:#eff8f5;padding:15px 10px;gap:7px;color:#1b4546;overflow-wrap:anywhere}
+#math{font:600 24px/1.42 var(--math)}
+#numbers{font:500 16px/1.6 Arial,var(--font);color:#3e6362;font-variant-numeric:tabular-nums}
+#math.small{font-size:19px}#numbers.small{font-size:14px}
+.blue{color:#286bdb}.green{color:#008571}.gold{color:#d97008}
+#ref{display:flex;gap:7px;align-items:center;color:#627a7e;font-size:13px}
+.extra .tabRow{min-height:57px}.btabs button{height:56px}
+#practice,#summary{padding:23px 26px 27px}.qhead{font-size:16px;gap:10px}
+.answers{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:16px}
+.answers button{border:1px solid #dbe6e4;padding:12px 15px;justify-content:flex-start;border-radius:11px;color:#344f57;text-align:left;gap:10px}
+.answers button b{background:#f1f6f5;color:#607976;border-radius:50%;font:600 14px/26px Arial;width:26px;flex:none;text-align:center}
+.answers button:hover,.answers button.correct{border-color:#14ac92;background:#eaf9f3}.answers .correct b{color:white;background:var(--green)}
+.answers button.wrong{border-color:#e99573;background:#fff4ec}
+.quizInfo,#quizCount,.quizDots{display:flex;align-items:center;gap:12px}
+.quizInfo{justify-content:space-between;color:#516a73;font-size:14px;margin-top:-6px;margin-bottom:15px}
+#quizCount b{color:var(--green);font-size:16px;font-variant-numeric:tabular-nums}
+.quizDots{gap:4px}.quizDots i{width:32px;height:6px;background:#e7eeed;border-radius:8px}.quizDots i.solved{background:#15ab8c}
+#redo{font-size:14px;min-height:40px;color:#526a72}#redo:hover{color:var(--green)}
+.exercise{--accent:#2365b4;--tint:#eaf3ff;scroll-margin-top:16px}
+.exercise+.exercise{border-top:1px solid var(--line);margin-top:24px;padding-top:23px}
+.exercise[data-tier="1"]{--accent:#087865;--tint:#e1f6ee}
+.exercise[data-tier="2"]{--accent:#a35513;--tint:#fff1da}
+.qhead h3{color:var(--accent);font-size:14px;gap:8px;background:var(--tint);border-radius:8px;padding:5px 11px 5px 6px}
+.qhead h3 span{font:700 13px/20px Arial;text-align:center;background:var(--accent);color:white;border-radius:6px;width:20px}
+.prompt{font-size:16px;line-height:1.8;margin-top:10px;overflow-wrap:anywhere}
+.answers button span{overflow-wrap:anywhere}.answers button{min-height:50px;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.answers button.wrong,.answers button.wrong:hover{color:#93451c;background:#fff4ec;border-color:#e99573}
+.answers .wrong b{background:#b95928;color:#fff}
+.feedback{margin-top:12px;line-height:1.8;background:#fff6e9;color:#92490d;padding:12px 16px;border-radius:10px;overflow-wrap:anywhere}
+.feedback:empty{display:none}.feedback.ok{color:#126454;background:#ecf9f5}.passed{color:#087865;white-space:nowrap;font-size:13px}
+.feedback summary{cursor:pointer;padding:9px 0 3px;font-size:14px;font-weight:600;width:fit-content}.feedback details p{padding:6px 0}
+.passed.retry{color:#a45414}
+@media(max-width:540px){.quizDots{display:none}.prompt{font-size:15px}.quizInfo{margin-bottom:10px}.answers{margin-top:10px}.exercise+.exercise{margin-top:19px;padding-top:18px}}
+#summary>p{line-height:1.85;color:#415961;margin-bottom:18px}
+.point{padding:15px 0 0;margin-top:15px;border-top:1px solid var(--line)}.point button{font-weight:650;color:#007968;text-align:left}.point p{margin-top:6px;line-height:1.85}
+.point small{font-size:14px;display:block;color:#995611;margin-top:5px}
+footer{gap:20px;padding:0 4px 20px}footer button{color:#526d70;font-size:14px}
+dialog{border:0;width:min(540px,92vw);border-radius:18px;padding:24px;box-shadow:0 10px 60px #10293028;color:var(--ink)}dialog::backdrop,#shade{background:#122f3961;backdrop-filter:blur(4px)}
+#dialogBody{margin-top:18px;color:#41575d}#dialogBody p{margin:10px 0;line-height:1.8}#dialogBody input{width:100%;border:1px solid #a6c8c0;border-radius:10px;padding:11px 14px}
+.results{max-height:52vh;overflow:auto;margin-top:12px}.results button{padding:12px 7px;border-bottom:1px solid var(--line);width:100%;justify-content:start;text-align:left}.results button:hover{background:#f2f9f7}
+.results small{color:var(--muted);margin-left:auto;white-space:nowrap}
+#notice{position:fixed;bottom:32px;left:50%;transform:translate(-50%,10px);padding:10px 18px;border-radius:12px;background:#153d3b;color:#fff;box-shadow:var(--shadow);transition:.2s;opacity:0;pointer-events:none;z-index:20;white-space:nowrap}#notice.show{opacity:1;transform:translate(-50%,0)}
+body:has(.big),body:has(dialog[open]){overflow:hidden}
+#lab.big{position:fixed;inset:0;z-index:10;background:#fff;overflow:auto;align-items:center}#lab.big .stage{height:calc(100dvh - 48px)}
+@media(min-width:1101px) and (max-height:840px){
+.top{height:64px}.shell{padding-top:19px}#hero{height:136px}main{gap:16px}
+#lab{padding:18px 22px}.stage{min-height:415px}#controls{gap:13px;margin:16px 0 20px}
+#fact{padding-top:15px}.formula{padding:12px}#rule{margin:9px 0 12px}
+.tabRow{min-height:58px}#tabs button{height:57px}.chapter{padding:9px 10px}
+}
+@media(max-width:1250px){
+.wrap{width:95%}.shell{gap:17px;grid-template-columns:210px minmax(0,1fr)}
+aside{padding:18px 10px 0}.chapter{gap:10px;padding:11px 8px}.chapter .art{width:41px;height:41px}.chapter .info{font-size:15px}
+#lab{padding:18px;gap:20px;grid-template-columns:minmax(0,1fr) 265px}.tabRow{padding:0 19px}#tabs{gap:18px}#tabs.many{gap:13px}
+#tabs button{font-size:15px}
+#goal{font-size:14px}.heroText{padding:0 23px}.stageBar{padding:10px 11px 12px}
+#hint{font-size:12px}#rule{font-size:14px}
+}
+@media(max-width:1099px){
+.shell{display:block;max-width:970px}aside{display:none;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:12;overflow:auto;border-radius:0 16px 16px 0;padding:18px 12px 0}
+.open aside{display:block}#menu,#closeMenu{display:flex}#closeMenu{margin-left:auto}#shade{position:fixed;inset:0;z-index:11}body.open{overflow:hidden}
+.top{gap:14px;height:65px}.edition{padding-left:15px}.tools{gap:15px}#hero{height:146px}#tabs.many button{height:46px}
+#tabs.many{gap:0 19px}#tabs.many .active:after{bottom:1px}
+}
+@media(max-width:850px){
+.wrap{width:94%}.edition{display:none}#lab{grid-template-columns:minmax(0,1fr) 233px;gap:14px;padding:15px}
+#goal{max-width:355px}.stageBar{flex-wrap:wrap}#hint{max-width:60%}#hint i{display:none}
+#tabs{gap:0 16px}#tabs button,#tabs.many button{font-size:14px;height:49px}.tabRow{min-height:50px}
+#mode button{padding:5px 9px}#rule{line-height:1.7}.formula{padding:12px 6px}
+}
+@media(max-width:730px){
+#lab{display:flex;flex-direction:column;gap:18px;padding:12px}
+#lab.big{align-items:stretch}#lab.big .stage{height:64dvh;flex:none}
+.side{padding:0 6px 7px}.stage{min-height:0;height:clamp(355px,95vw,445px)}
+#controls{grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:16px;margin:15px 0 19px}
+#fact{padding-top:14px}#rule{margin:8px 0 12px}#hint{max-width:none}
+#drawing{margin-top:38px}.answers{grid-template-columns:1fr;gap:9px}
+#practice,#summary{padding:17px}#search{width:34px;justify-content:center;padding:0;background:transparent;border:0}
+#search span,kbd,#help{display:none}.shell{padding-top:14px}main{gap:14px}.tools{gap:10px}
+#hero{height:135px}h1{font-size:27px;margin:6px 0 5px}#goal{max-width:62%;font-size:13px;line-height:1.5}
+#scenery svg{width:130%;margin-left:-30%}#scenery:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#e0f6ef 10%,#e0f6efa6 52%,transparent 75%)}
+.heroText{padding:0 18px;width:100%}
+#chapterNo{font-size:12px;gap:5px}#chapterNo span{font-size:12px}
+.brand{font-size:20px;gap:5px}.brand svg{width:33px}.top{height:59px;gap:5px}
+#saved{font-size:13px;gap:5px}
+#tabs,#tabs.many{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:0 12px;padding:7px 0}
+#tabs button,#tabs.many button{font-size:13px;height:auto;min-height:37px;white-space:normal;text-align:left;justify-content:start;gap:4px;line-height:1.4;padding:6px 0}
+#tabs button.active:after{bottom:0;height:2px}
+#tabs:not(.many) button:nth-child(3):last-child{grid-column:1/-1;justify-self:start}
+.tabRow{padding:0 14px;gap:5px}#star{align-self:flex-start;margin-top:7px;width:28px}
+.btabs{gap:15px}.btabs button{font-size:14px;height:50px;gap:5px}
+#ref{font-size:12px}#ref i{display:none}.extra .tabRow{min-height:50px}
+#mode{top:10px;left:10px}#zoom{top:10px;right:10px}.stageBar{gap:4px}#play{font-size:13px;padding:9px 12px}#hint{max-width:61%}
+.cHead{font-size:13px;gap:3px}.cHead>span{gap:4px}.cHead output{font-size:14px;min-width:36px;padding:0 6px}
+h3{font-size:16px}.qhead{font-size:15px}footer button{font-size:13px}#notice{font-size:13px}
+}
+@media(max-width:390px){
+#tabs button,#tabs.many button{font-size:12px}#tabs,#tabs.many{column-gap:6px}
+.brand{font-size:18px}#lab{padding:9px}#hint{font-size:11px;max-width:54%}.btabs{gap:12px}.btabs button{font-size:13px}#ref{font-size:11px}.tools{gap:6px}#controls{gap:9px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(min-width:1100px) and (max-width:1400px){
+ .shell{grid-template-columns:clamp(222px,18.5vw,260px) minmax(0,1fr)}
+ .chapter{gap:9px;padding-inline:8px}
+ .chapter .info{font-size:15px}.chapter .art{width:41px;height:41px}
+ .chapter>svg{width:14px}
+}
+@media(max-width:1120px) and (min-width:731px){#tabs.many{gap:0 17px}#tabs.many button{height:54px}}
+@media(max-width:730px){
+ #scenery:after{background:linear-gradient(90deg,#e0f6ef 12%,#e0f6efcf 56%,transparent 82%)}
+ #mode{max-width:calc(100% - 62px)}#mode button{white-space:nowrap}
+ #drawing{margin-top:42px}
+}
+@media(max-width:370px){#mode button{font-size:12px;padding:5px 6px}#mode{left:6px}#zoom{right:7px}}
+@media(min-width:731px) and (max-width:950px){#mode button{padding:5px 8px}}
+#graph .annot{paint-order:stroke;stroke:#f7fbfa;stroke-width:5px;stroke-linejoin:round}
+.stage:has(#mode:not(:empty)) #drawing{margin-top:44px}
+.stage:has(#mode:not(:empty)) #drawing.first{margin-top:30px}
+@media(max-width:730px){.stage:has(#mode:not(:empty)) #drawing.first{margin-top:43px}}
+#controls output{white-space:nowrap}
+.hyp{display:block;margin-top:3px;font-size:14px;color:#486766}
+@media(min-width:731px) and (max-width:776px){#tabs.many{gap:0 11px}#tabs.many button{font-size:13px}}
+#controls input[type=range]{border-radius:0}
+#mode:has(button:nth-child(4)) button{padding:5px 9px}
+@media(max-width:410px){#mode:has(button:nth-child(4)) button{font-size:12px;padding:5px 4px}}
+@media(max-width:345px){#mode:has(button:nth-child(4)) button{font-size:11px;padding:5px 3px}}
+#books{display:flex;background:#eff5f3;padding:4px;gap:3px;border-radius:13px}
+#books button{white-space:nowrap;min-height:35px;flex:1;padding:6px 15px;font-size:14px;font-weight:600;border-radius:10px;color:#506b6b}
+#books button[aria-pressed=true]{color:white;background:#058574;box-shadow:0 2px 5px #167a6628}
+#books button[aria-pressed=false]:hover{background:#dcece6}
+body[data-book="7a"] #scenery svg{filter:hue-rotate(17deg)}
+body[data-book="7b"] #scenery svg{filter:hue-rotate(-17deg)}
+.chapter .info{white-space:normal;line-height:1.48}
+#tabs button{white-space:normal;text-align:left}
+.results button small{padding-left:7px}
+@media(max-width:1140px){.edition{display:none}#books button{padding-inline:10px}}
+@media(max-width:940px){#search{width:36px;padding:0;justify-content:center}#search span,kbd{display:none}}
+@media(max-width:730px){
+ .top{height:auto;flex-wrap:wrap;padding:8px 0 10px;row-gap:5px}
+ #books{width:100%;order:5}#books button{padding-inline:2px;font-size:13px}
+ .heroText{padding-inline:14px}h1{font-size:clamp(21px,6.4vw,28px)}
+ #hint{max-width:56%}.results button{font-size:14px}
+ #tabs button b{white-space:nowrap}
+}
+@media(max-width:395px){#goal{max-width:74%}#tabs button{overflow-wrap:anywhere}}
+@media(min-width:731px){#tabs,#tabs.many{row-gap:0}}
+@media(min-width:1100px) and (max-width:1250px){.chapter .info{font-size:14px}}
+@media(min-width:1251px) and (max-width:1410px){.chapter .info{font-size:14px}}
+
+/* 给八字章名留足一行的空间 */
+.chapter{gap:9px;padding-inline:9px}
+.chapter .info{font-size:15px}
+@media(min-width:1100px) and (max-width:1410px){
+ .chapter{gap:7px;padding-inline:6px}
+ .chapter .info{font-size:14px}
+ .chapter .art{width:38px;height:38px}
+ .chapter>svg{flex-shrink:1}
+}
+@media(max-width:1099px){.chapter .info{font-size:15px}}
+@media(max-width:460px){#goal{max-width:70%;text-wrap:balance}}
+
+#hero,#scenery{background:#152c52}#scenery:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#152c52 6%,#152c52d9 32%,transparent 65%)}
+#chapterTitle{color:white}#goal{color:#d6ebff}#chapterNo{color:#bde8fa}#chapterNo span{background:#208788}
+#scenery svg{width:100%;margin:0}
+#tabs.many{gap:0 19px}#tabs.many button{font-size:14px;min-height:43px;height:auto;padding-block:14px}
+#drawing{margin-top:38px}#graph text{font-family:var(--font)}
+@media(max-width:1140px){.edition{display:block}}
+@media(max-width:920px){.edition{display:none}}
+@media(max-width:730px){.top{padding-block:10px}#scenery svg{width:140%;margin-left:-40%}#scenery:after{background:linear-gradient(90deg,#152c52 3%,#152c52dc 51%,#152c5211 96%)}#goal{max-width:68%}#tabs.many button{padding-block:6px;font-size:13px;min-height:38px}#tabs.many{gap:0 6px}#chapterTitle{font-size:clamp(20px,5.6vw,27px)}}
+@media(max-width:380px){#tabs.many button{font-size:12px}#goal{font-size:12px}}
+</style>
+</head>
+<body>
+<noscript><p>物理漫游需要 JavaScript 才能显示章节和互动动画。请在浏览器里允许此页面运行 JavaScript，然后刷新。</p></noscript>
+<header>
+ <div class="wrap top">
+  <button id="menu" class="icon" aria-label="章节目录" data-i="menu"></button>
+  <div class="brand"><svg width="44" height="44" viewBox="-23 -23 46 46"><g stroke="#087e85" fill="none" stroke-width="2"><ellipse rx="21" ry="8" transform="rotate(0)"/><ellipse rx="21" ry="8" transform="rotate(60)"/><ellipse rx="21" ry="8" transform="rotate(120)"/></g><circle r="4.8" fill="#ffae37"/><circle cx="17" cy="-4.6" r="3" fill="#4080ed"/></svg>物理漫游</div>
+  <span class="edition">人教版 · 八年级上册</span>
+  
+  <div class="tools">
+    <button id="search" aria-label="搜索知识点"><i data-i="search"></i><span>搜索知识点</span><kbd>Ctrl K</kbd></button>
+    <button id="saved"><i data-i="star"></i>我的收藏</button>
+    <button id="help" aria-label="使用帮助" title="使用帮助" class="icon" data-i="help"></button>
+  </div>
+ </div>
+</header>
+<div id="shade" hidden></div>
+<div class="wrap shell">
+ <aside>
+  <h2><i data-i="book"></i>章节目录<button id="closeMenu" class="icon" data-i="x" aria-label="关闭目录"></button></h2>
+  <nav id="chapters" aria-label="章节目录"></nav>
+  <div id="progress"></div>
+ </aside>
+ <main>
+   <section id="hero">
+    <div id="scenery"></div>
+    <div class="heroText"><div id="chapterNo"></div><h1 id="chapterTitle"></h1><p id="goal"></p></div>
+   </section>
+   <section class="panel" id="lesson">
+    <div class="tabRow">
+     <nav id="tabs" aria-label="本章小节"></nav>
+     <button class="icon" id="star"></button>
+    </div>
+    <div id="lab">
+     <div class="stage">
+      <div id="mode"></div>
+      <button class="icon" id="zoom" title="放大演示" aria-label="放大演示" data-i="expand"></button>
+      <div id="drawing"><svg id="graph" xmlns="http://www.w3.org/2000/svg" role="img"></svg></div>
+      <div class="stageBar"><button id="play"></button><span id="hint"></span></div>
+     </div>
+     <div class="side">
+      <div class="sectionTitle"><h3><i data-i="adjust"></i>参数调节</h3><button id="reset"><i data-i="reset"></i>重置</button></div>
+      <div id="controls"></div>
+      <div id="fact"><h3><i data-i="bulb"></i>核心知识</h3><p id="rule"></p><div class="formula"><div id="math"></div><div id="numbers"></div></div></div>
+     </div>
+    </div>
+   </section>
+   <section class="panel extra">
+    <div class="tabRow">
+      <div class="btabs"><button id="quizTab"><i data-i="pen"></i>随堂小测</button><button id="mapTab"><i data-i="list"></i>本章梳理</button></div>
+      <small id="ref"></small>
+    </div>
+    <div id="practice"></div><div id="summary" hidden></div>
+   </section>
+   <footer><button id="prev"></button><button id="next"></button></footer>
+ </main>
+</div>
+<dialog id="modal"><div class="sectionTitle"><h2 id="dialogTitle"></h2><button class="icon" data-i="x" aria-label="关闭" id="close"></button></div><div id="dialogBody"></div></dialog>
+<div id="notice" role="status"></div>
+<script>
+'use strict';
+const paths={
+ menu:'M3 5h18M3 12h18M3 19h18',
+ x:'M5 5l14 14M5 19L19 5',
+ search:'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5',
+ star:'M12 2 15 8.3l7 1-5 5 .9 7-5.9-3.2-6.1 3.2 1.1-7-5-5 6.9-1Z',
+ book:'M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15',
+ help:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9.3 9a2.8 2.8 0 1 1 4.1 2.5Q12 12.3 12 14M12 17h.01',
+ right:'m9 5 7 7-7 7',left:'m15 5-7 7 7 7',
+ adjust:'M3 7h3m5 0h10M3 17h10m5 0h3M11 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M18 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0',
+ reset:'M3 4v6h6M3.6 9A9 9 0 1 1 4 16',
+ bulb:'M9 17c0-3-4-4-4-9a7 7 0 0 1 14 0c0 5-4 6-4 9zM10 20h4M11 23h2',
+ expand:'M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5',
+ shrink:'M4 9h5V4m6 0v5h5m0 6h-5v5m-6 0v-5H4',
+ play:'M6 4Q6 2 8 3l13 8q1.5 1 0 2L8 21q-2 1-2-1Z',
+ pause:'M6 4h4v16H6zM15 4h4v16h-4z',
+ hand:'M8 12V4a2 2 0 1 1 4 0v7-3a2 2 0 0 1 4 0v4-2a2 2 0 0 1 4 0v6q0 6-6 6h-2q-3 0-5-3l-4-6a2 2 0 0 1 3-2l2 2Z',
+ pen:'M15 5l4 4M4 16 17 3q1-1 2 0l2 2q1 1 0 2L8 20l-6 2zM13 21h9',
+ list:'M9 6h12M9 12h12M9 18h12M3 5h1v1H3zM3 11h1v1H3zM3 17h1v1H3z',
+ check:'m4 12 5 5L20 6',spark:'m12 2 2.7 7.3L22 12l-7.3 2.7L12 22l-2.7-7.3L2 12l7.3-2.7Z'
+};
+function icon(id,w=20){return `<svg aria-hidden="true" width="${w}" height="${w}" viewBox="0 0 24 24" fill="${['play','pause'].includes(id)?'currentColor':'none'}" stroke="currentColor" stroke-width="${['play','pause'].includes(id)?0:1.9}" stroke-linejoin="round" stroke-linecap="round"><path d="${paths[id]}"/></svg>`}
+
+const $=id=>document.getElementById(id);
+const W=540,H=340,ink='#243f4a',muted='#58737c',blue='#377fec',green='#009d88',gold='#ed8a20',red='#d65c55',grid='#ccdfde';
+const list=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+const fmt=(x,d=2)=>String(+x.toFixed(d)).replace('-','−');
+const equals=(x,d=2)=>(Math.abs(+x.toFixed(d)-x)<1e-7?'＝':'≈')+fmt(x,d);
+const deg=Math.PI/180;
+const line=(x,y,X,Y,c=ink,w=2,dash='')=>`<line x1="${x}" y1="${y}" x2="${X}" y2="${Y}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${dash||'none'}"/>`;
+const rect=(x,y,w,h,c,rx=0,s='none',sw=1)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${c}" stroke="${s}" stroke-width="${sw}"/>`;
+const circle=(x,y,r,c,stroke='none',w=1)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" stroke="${stroke}" stroke-width="${w}"/>`;
+const path=(d,c='none',s='none',w=2)=>`<path d="${d}" fill="${c}" stroke="${s}" stroke-linejoin="round" stroke-linecap="round" stroke-width="${w}"/>`;
+const poly=(pts,c,s='none',w=2)=>path('M'+pts.join('L')+'Z',c,s,w);
+const tx=(x,y,t,c=ink,size=19,weight=550,anchor='middle',extra='')=>`<text x="${x}" y="${y}" fill="${c}" font-weight="${weight}" font-size="${size}" text-anchor="${anchor}" dominant-baseline="central" ${extra}>${t}</text>`;
+const mathText=(x,y,t,c=ink,size=23,italic=false)=>tx(x,y,t,c,size,600,'middle',`style="font-family:var(--math);font-style:${italic?'italic':'normal'}"`);
+const tag=(x,y,t,c=ink,w=120,bg='#ffffff')=>rect(x-w/2,y-18,w,36,bg,10,c+'44')+tx(x,y,t,c,17,650);
+const handle=(x,y,id,c=green,r=7)=>`<g data-drag="${id}">${circle(x,y,r+6,c+'25')+circle(x,y,r+2,'white',c,2)+circle(x,y,r-2,c)+circle(x,y,21,'transparent')}</g>`;
+const frame=(s,formula,numbers,drag=null)=>({s,formula,numbers,drag});
+const control=(label,min,max,value,step=1,symbol='',unit='')=>({label,min,max,value,step,symbol,unit});
+const variant=(label,controls,hint,rule,draw,anim=0,seconds=6,once=false)=>({label,controls,hint,rule,draw,anim,seconds,once});
+const labs={};
+
+function badge(i){
+ const c=['#7457c4','#2762c5','#06867b','#c45132','#ad7012','#4d65b5','#0987aa'][i];
+ const d=['M5 5h22M16 5v4L9 22M5 20Q16 32 27 20','M4 23a12 12 0 1 1 24 0H4M16 19l7-9M8 17H6M16 8V6','M3 16h3l3-9 5 19 4-22 4 17 3-10 2 5h3','M13 19V6a3 3 0 0 1 6 0v13a6 6 0 1 1-6 0M16 11v12M23 8h4M23 13h3','M16 4 3 26h26ZM2 14h10l11 3 7 5M22 14l8 2','M16 2Q4 16 16 30Q28 16 16 2ZM2 16h28M3 9h10l15 7-15 7H3','M16 4v24M5 8h22M10 28h12M7 8 2 19h10L7 8m18 0-5 11h10Z'][i];
+ return `<span class="art" style="color:${c};background:${c}14"><svg viewBox="0 0 32 32" style="width:72%"><path d="${d}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>${i?'':circle(9,22,4,c)}</svg></span>`
+}
+function panorama(){
+ return `<svg viewBox="0 0 1000 160" preserveAspectRatio="xMaxYMid slice"><defs><linearGradient id="night"><stop stop-color="#152c52"/><stop offset="1" stop-color="#175687"/></linearGradient><linearGradient id="planet" x2="0.6" y2="1"><stop stop-color="#ffdf99"/><stop offset="1" stop-color="#ef8157"/></linearGradient></defs>
+ <path fill="url(#night)" d="M-600 -100h1800v360H-600z"/>${list(105,i=>circle(410+(i*217%590),i*i*23%159,.55+i%4*.29,'#e3ffffb5'))}
+ <path d="M500 111l66-60 46 27 22-50 57 22" fill="none" stroke="#b0eefc50"/>${[[500,111],[566,51],[612,78],[634,28],[691,50]].map(p=>circle(...p,2.6,'#a5f4ff')).join('')}
+ <g transform="translate(727 76) rotate(-21)"><ellipse rx="95" ry="15" fill="none" stroke="#ffe5c4" stroke-width="5"/><circle r="51" fill="url(#planet)"/><path d="M-95 0A95 15 0 0 0 95 0" fill="none" stroke="#ffe5c4" stroke-width="5"/></g>
+ <path fill="#147593" d="M357 168L614 130 748 161 870 105 927 132 1000 90V200Z"/><path fill="#112947" d="M500 160L710 140 750 150 906 119 1000 136V200H500Z"/>
+ <g transform="translate(903 72)"><path d="M-34 68L0 0 34 68M0 0V68" stroke="#a3cce6" stroke-width="6" fill="none"/><g transform="rotate(27)"><path d="M-70 -17H9V17H-70Z" fill="#e1f6ff"/><rect x="9" y="-12" width="43" height="24" fill="#70cfda"/><path d="M52 0h22" stroke="#d6ebff" stroke-width="13"/><path d="M-70 -22v44M7 -17v34M52 -14v28" stroke="#fcaf5d" stroke-width="8"/></g><circle r="11" fill="#122947" stroke="#fff" stroke-width="3"/></g></svg>`;
+}
+
+const cn='〇一二三四五六';
+const shortTitles={pendulum:'摆动的快慢',ruler:'长度与时间',move:'运动的描述',speed:'运动的快慢',track:'速度的测量',sound:'声音的传播',pitch:'声音的特性',noise:'噪声控制',room:'隔音房间',kitchen:'厨房实验',straight:'光的直线传播',mirror:'平面镜成像',uses:'生活中的透镜',image:'凸透镜成像',eye:'眼睛和眼镜',scope:'制作望远镜',lab:'测量密度'};
+const chapters=[
+['开启科学探究之旅',1,'两个摆同时出发，哪一个先回来？','从观察提出问题，作出猜想，设计对照实验，记录数据并交流结论。保留与猜想不符的数据，检查条件再重复实验。',[
+['开启科学探究之旅',1,'pendulum','两摆在同一地点，从相同的小角度静止释放。保持摆球相同，只改变摆长。摆越长，往返一次用时越长。图中采用小角度模型，忽略阻力。','摆长从悬点量到摆球中心。回到原位置且运动方向相同才算一个完整周期。']]],
+['机械运动',10,'用刻度尺和钟表记录位置的变化。','先选参照物，再测路程和时间。用相同时间比路程或相同路程比时间，最后用速度统一描述快慢。',[
+['长度和时间的测量',11,'ruler','使用刻度尺先看零刻度、量程和分度值，视线正对刻度，估读到分度值的下一位。物体长度等于末端读数减去起点读数。','记录数值要带单位。多次测量取平均值可减小随机误差，不能消除所有误差。'],
+['运动的描述',17,'move','物体相对于参照物的位置随时间改变，就说它在运动。两辆车同向同速行驶，彼此相对静止，相对路边的树却在运动。','说物体运动或静止时，要说明相对于谁。'],
+['运动的快慢',20,'speed','速度表示物体运动的快慢。匀速直线运动中，路程与时间成正比，路程随时间变化的图线越陡，速度越大。','1 m/s＝3.6 km/h。代入公式前先统一单位。'],
+['速度的测量',25,'track','测平均速度要记录同一段路程和对应的时间。模拟小车从静止开始沿斜面加速，分别记录中点和终点时刻，比较各段平均速度。','全程平均速度是总路程除以总时间，通常不等于两段速度的算术平均值。']]],
+['声现象',31,'从一次振动出发，追踪声音怎样传到耳边。','从声源、传播介质和接收者三个环节分析声音。把波形和听觉感受联系起来，再研究回声、测距与隔音。',[
+['声音的产生与传播',32,'sound','物体振动产生声音。声波可以在固体、液体和气体中传播，真空不能传声。15 ℃ 的空气中声速约为 340 m/s。','介质中的粒子在原位置附近振动，不会跟着声波一路跑到耳边。'],
+['声音的特性',37,'pitch','频率决定音调，单位是赫兹。振幅越大，在其余条件相同时听到的声音通常越响。不同发声体的材料、结构等会影响音色。','区分声音高低和声音大小。图中横轴是时间，纵向表示振动位移。'],
+['声的利用',44,'sonar','回声能传递距离信息。声呐测深时，声波从船底到海底再返回，测得的是往返时间。声还可以传递能量，例如超声清洗。','测深时用声速乘往返时间后还要除以 2。'],
+['噪声的危害和控制',49,'noise','不需要的声音会干扰学习和休息。可在声源处减弱振动，在传播途中设置屏障，或在接收处使用耳罩。','分贝数的变化不能按普通倍数理解。读数仅为本实验的模拟值。'],
+['跨学科实践：制作隔音房间模型',53,'room','固定声源音量、测点和距离，每次只改变一种材料或门缝状态。比较相同测点改造前后的声级差，并多次测量。','材料效果和密封效果要分别比较，模拟数据不能代替实际测量。']]],
+['物态变化',57,'追踪热量的去向，分清六种物态变化。','温度描述冷热程度。先看初态与末态，再判断吸热或放热。熔化和沸腾时，吸热并不一定使温度升高。',[
+['温度',58,'temp','液体温度计利用液体热胀冷缩的规律。测液温要让玻璃泡充分浸入，不碰底和壁。示数稳定后，玻璃泡仍留在液体中，平视液柱顶端读数。','先找零刻度，判断在零上还是零下。'],
+['熔化和凝固',64,'melt','晶体熔化吸热，凝固放热。在给定压强下，冰和水共存时温度保持在熔点。非晶体通常没有固定的熔点。','0 ℃ 时可以是冰、水或冰水混合物，不能只凭温度确定状态。'],
+['汽化和液化',70,'boil','蒸发可在任何温度下从液面发生。沸腾在液体内部和表面同时进行，达到沸点后还需继续吸热。气体液化要放热。','沸点随气压改变。一个标准大气压下，纯水的沸点是 100 ℃。'],
+['升华和凝华',77,'frost','固态直接变成气态叫升华，要吸热。气态直接变成固态叫凝华，要放热。低温下，水蒸气可在冷表面形成霜。','霜来自水蒸气直接凝华。液态水结冰是凝固。'],
+['跨学科实践：探索厨房中的物态变化问题',81,'kitchen','热水蒸发产生看不见的水蒸气，遇到温度较低的锅盖可能液化为小水滴。保持水温、时间不变，比较不同盖温下的凝露。','白气由微小液滴组成。图中露点是给定湿度条件下开始凝露的温度。']]],
+['光现象',87,'沿光线追踪影子、镜像和水中的折线。','光线用于表示光的传播路径和方向。在同种均匀介质中画直线，到达界面后先画法线，再判断反射或折射方向。',[
+['光的直线传播',88,'straight','光在同种均匀介质中沿直线传播。物体上下两端发出的光穿过小孔后交叉，落在屏上形成倒立实像。','小孔形状不会决定清晰像的形状。光屏越远，像越大，也会变暗。'],
+['光的反射',93,'bounce','反射光线、入射光线和法线在同一平面内，两条光线分居法线两侧，反射角等于入射角。漫反射中的每条光线也遵守这个规律。','入射角从法线量起，不能从镜面量起。'],
+['平面镜成像',98,'mirror','平面镜所成的像是正立、等大的虚像。物、像到镜面的距离相等，对应点的连线垂直于镜面。','虚像是反射光线反向延长线的交点形成的，不能用光屏承接。'],
+['光的折射',103,'bend','光从空气斜射入水中时，折射光线靠近法线。光从水中斜射入空气并发生折射时，折射光线远离法线。光路可逆。','垂直入射时传播方向不变，但光在不同介质中的速度可能不同。'],
+['光的色散',107,'prism','白光经过三棱镜后分解为不同颜色的光，因为玻璃对各色光的折射程度不同。红、绿、蓝三种色光按适当比例混合可得到白光。','色光混合和颜料混合的规律不同。红外线和紫外线都不可见。']]],
+['透镜及其应用',113,'移动物体，看看像落在哪里。','先辨别透镜会聚还是发散，再把物距与一倍、二倍焦距比较，判断像的性质，理解相机、眼镜和望远镜。',[
+['透镜',114,'lens','凸透镜中间厚、边缘薄，对光有会聚作用。凹透镜中间薄、边缘厚，对光有发散作用。焦点到光心的距离叫焦距。','会聚和发散说的是透镜对光的作用，要与入射方向比较。'],
+['生活中的透镜',118,'uses','照相机在感光元件上成倒立缩小的实像，投影仪在屏上成倒立放大的实像。用放大镜近看文字时得到正立放大的虚像。','实像可用屏承接，虚像需透过透镜观察。'],
+['凸透镜成像的规律',122,'image','物在二倍焦距外成倒立缩小实像，在一倍与二倍焦距之间成倒立放大实像，在一倍焦距内成正立放大虚像。','物距等于二倍焦距时成等大实像，等于一倍焦距时出射光平行，有限距离处不能成清晰像。'],
+['眼睛和眼镜',126,'eye','眼球内的晶状体等相当于凸透镜，视网膜相当于光屏。近视眼看远处时像落在视网膜前，远视眼看近处时像落在视网膜后。','近视用凹透镜矫正，远视用凸透镜矫正。动画只表示光路原理。'],
+['跨学科实践：制作望远镜',130,'scope','双凸透镜望远镜中，物镜使远景成倒立实像，目镜再像放大镜一样观察这个像。调节两镜间距，使远景清晰。','望远镜增大的是视角。图中采用观察远物、出射光平行的理想模型。']]],
+['质量与密度',138,'从天平和量筒的读数推断物质的特性。','质量表示物体所含物质的多少，密度表示单位体积的质量。先分清物体和物质，再用测量数据求密度、估算质量或判断空心。',[
+['质量',139,'mass','质量通常不随物体形状、状态或位置改变。天平放水平，游码归零后调平衡。左盘放物体，右盘加砝码，再移动游码至平衡。','平衡时，质量等于砝码总质量加游码示数。称量时不能再调平衡螺母。'],
+['密度',144,'rho','在相同状态和条件下，均匀物质的质量与体积成正比。质量与体积之比叫密度，质量与体积关系图线越陡，密度越大。','同种物质取一半，质量和体积一起减半，密度不变。1 g/cm³＝1000 kg/m³。'],
+['测量液体和固体的密度',149,'lab','测固体密度可先称质量，再用排水法测体积。测液体时先称杯和液体，倒出一部分到量筒，再称杯和剩余液体，求质量差。','排水法适用于能浸没且不吸水、不溶于水、不与水反应的物体。量筒中 1 mL 等于 1 cm³。'],
+['密度的应用',152,'hollow','用质量除以材料密度求材料的实际体积。若物体外部体积更大，且只由该材料和质量可忽略的空气组成，就可以求出空腔大小。','材料密度与含空腔物体的平均密度要区分。']]]];
+const book={code:'p8',name:'八年级上册',chapters,end:158,badges:[0,1,2,3,4,5,6]};
+const lessons=book.lessons=chapters.flatMap(([chapter,start,goal,overview,items],ch)=>items.map(([title,page,id,note,trap],n)=>({book,chapter,ch,n,title,page,id,note,trap,num:ch?ch+'.'+(n+1):'探究'})));
+
+const quizBank={
+ "pendulum": [
+  [
+   "想研究摆长是否影响摆动快慢，应该只改变什么？",
+   [
+    "摆球质量",
+    "摆长",
+    "释放角度"
+   ],
+   1,
+   "一次只研究一个因素。",
+   "摆长是要研究的因素，摆球和释放角度应保持相同。"
+  ],
+  [
+   "甲摆 10 次用 14 s，乙摆 15 次用 24 s。哪个摆动更快？",
+   [
+    "一样快",
+    "乙",
+    "甲"
+   ],
+   2,
+   "比较完成一次往返的时间。",
+   "甲每次用 1.4 s，乙每次用 1.6 s。甲用时更短，摆得更快。"
+  ],
+  [
+   "短摆用轻球，长摆用重球，结果短摆更快。怎样进一步检验摆长的影响？",
+   [
+    "原样多测十次就能确定",
+    "换用相同摆球和相同小摆角，分别测多次",
+    "同时增大长摆的释放角度"
+   ],
+   1,
+   "重复测量能消除条件不同的影响吗？",
+   "原实验同时改变摆长和质量，不能区分两者的影响。先控制其他条件，再多次测量比较。"
+  ]
+ ],
+ "ruler": [
+  [
+   "分度值为 1 mm 的刻度尺，通常要估读到哪一位？",
+   [
+    "0.1 mm",
+    "1 mm",
+    "1 cm"
+   ],
+   0,
+   "估读到最小刻度的下一位。",
+   "1 mm 的下一位是 0.1 mm，也就是 0.01 cm。"
+  ],
+  [
+   "物体两端分别对准 2.30 cm 和 8.75 cm，物长多少？",
+   [
+    "8.75 cm",
+    "6.45 cm",
+    "11.05 cm"
+   ],
+   1,
+   "读数的起点不在零刻度。",
+   "用末端读数减去初始读数，8.75−2.30＝6.45 cm。"
+  ],
+  [
+   "100 张相同的纸叠放，厚度三次测得 9.8、10.0、9.9 mm。估计一张纸厚多少？",
+   [
+    "0.99 mm",
+    "0.099 mm",
+    "0.0099 mm"
+   ],
+   1,
+   "先平均，再除以张数。",
+   "三次平均值为 9.9 mm，除以 100 得 0.099 mm。累积测量更适合测薄物体。"
+  ]
+ ],
+ "move": [
+  [
+   "坐在行驶的列车中，乘客相对于哪个物体静止？",
+   [
+    "经过的车站",
+    "路旁电线杆",
+    "所坐的座椅"
+   ],
+   2,
+   "比较相对位置。",
+   "乘客相对座椅的位置没有改变。"
+  ],
+  [
+   "两车向东行驶，甲每秒走 8 m，乙每秒走 6 m。以甲为参照物，乙向哪边运动？",
+   [
+    "向西",
+    "向东",
+    "静止"
+   ],
+   0,
+   "想象自己坐在较快的车上。",
+   "每秒乙相对甲向后退 2 m，所以相对甲向西运动。"
+  ],
+  [
+   "甲、乙两车从同处向东匀速出发，10 s 后甲领先 40 m。乙的速度是 18 km/h，甲的速度是多少？",
+   [
+    "9 m/s",
+    "7 m/s",
+    "22 m/s"
+   ],
+   0,
+   "先统一单位，再利用相对速度。",
+   "乙的速度为 5 m/s。甲每秒多行 40÷10＝4 m，所以甲的速度是 9 m/s。"
+  ]
+ ],
+ "speed": [
+  [
+   "匀速跑完 60 m 用 12 s，速度是多少？",
+   [
+    "12 m/s",
+    "5 m/s",
+    "0.2 m/s"
+   ],
+   1,
+   "速度表示每秒走多远。",
+   "60÷12＝5 m/s。"
+  ],
+  [
+   "汽车速度为 72 km/h，按此速度行驶 15 s，路程是多少？",
+   [
+    "20 m",
+    "1080 m",
+    "300 m"
+   ],
+   2,
+   "先将 km/h 换算成 m/s。",
+   "72÷3.6＝20 m/s，15 s 走 20×15＝300 m。"
+  ],
+  [
+   "一列长 120 m 的火车以 15 m/s 匀速通过长 480 m 的桥。从车头上桥到车尾离桥要多久？",
+   [
+    "32 s",
+    "40 s",
+    "24 s"
+   ],
+   1,
+   "车尾离桥时，车头在桥外多远？",
+   "车头共走过桥长加车长，即 600 m。用时 600÷15＝40 s。"
+  ]
+ ],
+ "track": [
+  [
+   "测小车平均速度，要测哪两个量？",
+   [
+    "路程和对应时间",
+    "质量和时间",
+    "路程和质量"
+   ],
+   0,
+   "回想速度的定义。",
+   "平均速度由这段路程除以走完它的时间得到。"
+  ],
+  [
+   "小车到达 40 cm 处时计时 2.0 s，到达 100 cm 处时计时 3.2 s。这一段的平均速度是多少？",
+   [
+    "50 cm/s",
+    "31.25 cm/s",
+    "18.75 cm/s"
+   ],
+   0,
+   "路程与用时都要作差。",
+   "路程为 60 cm，用时 1.2 s，平均速度为 50 cm/s。"
+  ],
+  [
+   "小车经过前后两个各 60 cm 的路段，平均速度分别为 20、30 cm/s。全程平均速度是多少？",
+   [
+    "25 cm/s",
+    "24 cm/s",
+    "26 cm/s"
+   ],
+   1,
+   "先求前后两段各用多少时间。",
+   "两段用时分别为 3 s 和 2 s，全程平均速度为 120÷5＝24 cm/s。"
+  ]
+ ],
+ "sound": [
+  [
+   "声音是怎样产生的？",
+   [
+    "物体振动",
+    "物体发光",
+    "物体升温"
+   ],
+   0,
+   "想想拨动琴弦时的现象。",
+   "发声的琴弦在振动，振动是发声的原因。"
+  ],
+  [
+   "玻璃罩内的闹钟仍在振动，抽走空气后，直接通过罩内空气传来的声响怎样变化？",
+   [
+    "逐渐变弱",
+    "逐渐变强",
+    "保持不变"
+   ],
+   0,
+   "考虑传声的介质。",
+   "空气越来越稀薄，传声能力减弱，真空不能传播声音。"
+  ],
+  [
+   "一次雷电发生后约 3 s 听到雷声。若声速为 340 m/s，忽略光的传播时间，雷电发生处距离多远？",
+   [
+    "约 113 m",
+    "约 510 m",
+    "约 1.02 km"
+   ],
+   2,
+   "声音只从雷电处传到耳朵一次。",
+   "声音走过 340×3＝1020 m，即 1.02 km，单程传播无需除以 2。"
+  ]
+ ],
+ "pitch": [
+  [
+   "同一根弦振动频率越高，哪个量一定越高？",
+   [
+    "声速",
+    "响度",
+    "音调"
+   ],
+   2,
+   "频率表示每秒振动次数。",
+   "音调由振动频率决定，响度还与振幅等因素有关。"
+  ],
+  [
+   "甲乙两音在相同条件下频率都是 400 Hz，甲振幅更大。甲听起来通常怎样？",
+   [
+    "音调相同，响度更大",
+    "音调更高，响度相同",
+    "音调更低，响度更大"
+   ],
+   0,
+   "分别判断频率和振幅。",
+   "频率相同说明音调相同，其余条件相同时振幅越大，响度越大。"
+  ],
+  [
+   "甲在 0.02 s 内振动 8 次，乙在 0.03 s 内振动 15 次。乙振幅较小，其他条件相同。乙相对甲怎样？",
+   [
+    "音调高，响度大",
+    "音调低，响度小",
+    "音调高，响度小"
+   ],
+   2,
+   "比较每秒的次数，不能只看总次数。",
+   "甲为 400 Hz，乙为 500 Hz。乙的频率高，振幅小，所以音调高、响度小。"
+  ]
+ ],
+ "sonar": [
+  [
+   "超声清洗主要利用了声能传递什么？",
+   [
+    "能量",
+    "颜色",
+    "质量"
+   ],
+   0,
+   "清洗时要使污物脱离表面。",
+   "超声波能传递能量，帮助污物从表面脱离。"
+  ],
+  [
+   "船发出声波后 0.4 s 收到海底回声。水中声速 1500 m/s，海深多少？",
+   [
+    "600 m",
+    "300 m",
+    "150 m"
+   ],
+   1,
+   "计时包含去和回。",
+   "往返路程为 600 m，水深为 300 m。"
+  ],
+  [
+   "同一船在两处测深，回声时间依次为 0.32 s 和 0.46 s，水中声速均为 1500 m/s。第二处比第一处深多少？",
+   [
+    "210 m",
+    "105 m",
+    "345 m"
+   ],
+   1,
+   "先求往返时间差。",
+   "往返时间增加 0.14 s，深度差为 1500×0.14÷2＝105 m。"
+  ]
+ ],
+ "noise": [
+  [
+   "给机器装上减振垫，主要在哪一环节减少噪声？",
+   [
+    "传播途中",
+    "声源处",
+    "人耳处"
+   ],
+   1,
+   "哪个物体的振动减弱了？",
+   "减振垫直接减弱机器引起的振动，属于声源处控制。"
+  ],
+  [
+   "道路隔音屏与人戴耳罩分别在哪个环节控制噪声？",
+   [
+    "声源处、传播途中",
+    "传播途中、人耳处",
+    "都在声源处"
+   ],
+   1,
+   "看措施靠近声源还是接收者。",
+   "隔音屏位于传播路径，耳罩保护接收声音的人耳。"
+  ],
+  [
+   "同一测点先测得 82 dB，装屏障后为 71 dB，再改善密封后为 66 dB。哪种说法可靠？",
+   [
+    "最后比最初低 16 dB",
+    "密封单独降低了 16 dB",
+    "响度恰好变为原来的 66/82"
+   ],
+   0,
+   "分清总变化量和第二步的变化量。",
+   "总声级差是 82−66＝16 dB，第二步再降 5 dB。不能将分贝读数直接相除来表示响度比。"
+  ]
+ ],
+ "room": [
+  [
+   "换隔音材料时，哪一项应保持不变？",
+   [
+    "声源与测点的位置",
+    "所有材料的种类",
+    "实验结果"
+   ],
+   0,
+   "只改变待比较的因素。",
+   "固定位置可避免传播距离变化影响比较。"
+  ],
+  [
+   "同一声源和测点下，三种模型内分别为 58、63、54 dB。哪个隔音效果最好？",
+   [
+    "第二种",
+    "第一种",
+    "第三种"
+   ],
+   2,
+   "比较传入模型的声级。",
+   "在同样条件下，内部声级越低，说明传入的声音越弱。"
+  ],
+  [
+   "甲模型用双层板且门缝封严，乙用单层板且门缝敞开，甲更安静。要判断板层数的作用，应怎样补测？",
+   [
+    "只重复原来的测量",
+    "将甲的声源移远",
+    "把乙也封严，其他条件不变再比较"
+   ],
+   2,
+   "层数之外还变了哪个条件？",
+   "先让门缝状态相同，再比较单层和双层，才能排除漏声带来的影响。"
+  ]
+ ],
+ "temp": [
+  [
+   "温度描述物体的什么性质？",
+   [
+    "所含物质多少",
+    "冷热程度",
+    "运动快慢"
+   ],
+   1,
+   "想一想体温计测量什么。",
+   "温度是表示物体冷热程度的物理量。"
+  ],
+  [
+   "温度从 −6 ℃ 升到 4 ℃，升高多少？",
+   [
+    "−2 ℃",
+    "2 ℃",
+    "10 ℃"
+   ],
+   2,
+   "计算末温减初温。",
+   "4−（−6）＝10 ℃。"
+  ],
+  [
+   "温度计的 −10 ℃ 与 0 ℃ 之间分成 5 个等间隔。液面从 −10 ℃ 向上移 3 格，再下降 1 格，最终温度是多少？",
+   [
+    "−8 ℃",
+    "−4 ℃",
+    "−6 ℃"
+   ],
+   2,
+   "先算分度值和净移动格数。",
+   "每格是 2 ℃，最终上升 2 格，共升高 4 ℃，因此示数为 −6 ℃。"
+  ]
+ ],
+ "melt": [
+  [
+   "冰熔化成水需要怎样的热量交换？",
+   [
+    "吸热",
+    "放热",
+    "既不吸热也不放热"
+   ],
+   0,
+   "从固态变成液态。",
+   "熔化需要吸热，即使熔化过程中温度保持不变。"
+  ],
+  [
+   "标准大气压下，冰水混合物持续吸热，冰还没有全部熔化。温度怎样变化？",
+   [
+    "保持 0 ℃",
+    "不断升高",
+    "不断降低"
+   ],
+   0,
+   "晶体熔化时有一段平台。",
+   "热量用于冰的熔化，冰水共存时保持在熔点。"
+  ],
+  [
+   "某晶体均匀受热，第 3 分钟开始熔化，第 9 分钟恰好熔完。忽略散热，熔化阶段吸热功率恒定。第 7 分钟末约有多少已经熔化？",
+   [
+    "7/9",
+    "2/3",
+    "1/3"
+   ],
+   1,
+   "只统计从开始熔化算起的时间。",
+   "熔化共用 6 分钟，到第 7 分钟末已熔化 4 分钟，比例为 4/6＝2/3。"
+  ]
+ ],
+ "boil": [
+  [
+   "晾在室内的湿衣服慢慢变干，主要发生什么变化？",
+   [
+    "蒸发",
+    "沸腾",
+    "液化"
+   ],
+   0,
+   "液面上也能发生汽化。",
+   "水在常温下从衣服表面蒸发，不需要先沸腾。"
+  ],
+  [
+   "标准大气压下，纯水正在沸腾。加大供热且水未烧干，通常会怎样？",
+   [
+    "温度不断上升",
+    "温度不变，汽化加快",
+    "温度降低，汽化减慢"
+   ],
+   1,
+   "沸腾时吸收的热量用到哪里？",
+   "气压不变时沸点保持不变，更多热量可使更多水汽化。"
+  ],
+  [
+   "两份等量同温的水，甲摊在宽盘里吹风，乙放在窄杯中静置。若要单独验证液面面积的影响，应如何改进？",
+   [
+    "只把甲的水加热",
+    "让两者处于相同的空气流动条件",
+    "让乙的水量变少"
+   ],
+   1,
+   "原实验中有两个因素同时不同。",
+   "固定温度、空气流动、湿度等条件，仅让液面面积不同，再比较相同时间的蒸发量。"
+  ]
+ ],
+ "frost": [
+  [
+   "冬天窗上由水蒸气直接形成的冰花属于什么变化？",
+   [
+    "凝华",
+    "液化",
+    "凝固"
+   ],
+   0,
+   "判断初态与末态。",
+   "水蒸气为气态，冰花为固态，气态直接变为固态是凝华。"
+  ],
+  [
+   "冰冻的衣服在零下也能慢慢变干，冰发生什么变化？",
+   [
+    "升华放热",
+    "升华吸热",
+    "凝华吸热"
+   ],
+   1,
+   "冰直接变成水蒸气。",
+   "固态直接变为气态叫升华，需要吸热。"
+  ],
+  [
+   "冰箱内壁结霜，取出的冰块在盘中变成水。两个过程依次怎样换热？",
+   [
+    "先凝固放热，再液化吸热",
+    "先凝华放热，再熔化吸热",
+    "两个过程都吸热"
+   ],
+   1,
+   "分别找出结霜和化冰的初态。",
+   "水蒸气变霜属于凝华，放热。冰变水属于熔化，吸热。"
+  ]
+ ],
+ "kitchen": [
+  [
+   "热汤上方可见的白气主要由什么组成？",
+   [
+    "烟尘",
+    "看不见的水蒸气",
+    "小水滴"
+   ],
+   2,
+   "纯水蒸气透明。",
+   "水蒸气遇冷液化成大量小水滴，散射光后形成白气。"
+  ],
+  [
+   "同一锅热水上方，条件相同的两块盖板，一块低于露点，一块高于露点。哪块容易凝露？",
+   [
+    "高于露点的盖板",
+    "低于露点的盖板",
+    "一定一样多"
+   ],
+   1,
+   "看水蒸气在哪一面更易液化。",
+   "低温盖板让附近水蒸气冷却到露点以下，更容易出现小水滴。"
+  ],
+  [
+   "模拟实验中，20 ℃ 盖板在 4 分钟收集 8 g 凝结水，35 ℃ 盖板在 3 分钟收集 4.5 g。每分钟平均收集量相差多少？",
+   [
+    "3.5 g",
+    "0.5 g",
+    "1.5 g"
+   ],
+   1,
+   "两次收集时长不同。",
+   "平均每分钟分别收集 8÷4＝2 g 和 4.5÷3＝1.5 g，差为 0.5 g。"
+  ]
+ ],
+ "straight": [
+  [
+   "哪种现象主要由光沿直线传播形成？",
+   [
+    "镜子里的像",
+    "树荫下的影子",
+    "水中筷子看似弯折"
+   ],
+   1,
+   "想一想光被挡住后会怎样。",
+   "在均匀空气中，光沿直线传播，光被树叶挡住的地方形成影子。"
+  ],
+  [
+   "小孔成像中，物体上端发出的光穿过小孔后落在屏的哪一侧？",
+   [
+    "上侧",
+    "下侧",
+    "只落在正中心"
+   ],
+   1,
+   "画一条从上端穿过小孔的直线。",
+   "光线穿过小孔后继续沿直线传播，上端的光落在屏下侧，形成倒立像。"
+  ],
+  [
+   "物高 6 cm，物到小孔 24 cm，光屏离孔 16 cm。按图中相似三角形关系，像高是多少？",
+   [
+    "3 cm",
+    "9 cm",
+    "4 cm"
+   ],
+   2,
+   "像高与物高之比等于屏距与物距之比。",
+   "像高为 6×16÷24＝4 cm，像倒立。"
+  ]
+ ],
+ "bounce": [
+  [
+   "反射角是反射光线与哪条线的夹角？",
+   [
+    "镜面",
+    "法线",
+    "入射光线"
+   ],
+   1,
+   "先在入射点作镜面的垂线。",
+   "反射角和入射角都从法线量起。"
+  ],
+  [
+   "入射光线与镜面夹角为 25°，反射角为多少？",
+   [
+    "65°",
+    "25°",
+    "50°"
+   ],
+   0,
+   "镜面与法线垂直。",
+   "入射角为 90°−25°＝65°，反射角也为 65°。"
+  ],
+  [
+   "入射方向不变，平面镜在入射面内转过 10°，入射角从 30° 变为 40°。反射光线方向改变多少？",
+   [
+    "40°",
+    "10°",
+    "20°"
+   ],
+   2,
+   "法线也转过相同的角度。",
+   "入射光线与反射光线的夹角由 60° 增至 80°。入射方向未变，反射方向改变了 20°。"
+  ]
+ ],
+ "mirror": [
+  [
+   "平面镜所成的像是什么性质？",
+   [
+    "正立放大虚像",
+    "倒立等大实像",
+    "正立等大虚像"
+   ],
+   2,
+   "比较物像的大小和能否用屏接收。",
+   "平面镜成正立、等大的虚像。"
+  ],
+  [
+   "人距平面镜 2.5 m，人与像相距多远？",
+   [
+    "5 m",
+    "2.5 m",
+    "1.25 m"
+   ],
+   0,
+   "把镜前和镜后距离相加。",
+   "人与像分别在镜前和镜后 2.5 m 处，总距离为 5 m。"
+  ],
+  [
+   "人静止，竖直平面镜沿垂直镜面的方向向人平移 0.4 m，仍在人前方。像相对地面如何移动？",
+   [
+    "向人靠近 0.8 m",
+    "向人靠近 0.4 m",
+    "保持不动"
+   ],
+   0,
+   "每一时刻镜面都位于人与像的中间。",
+   "镜面靠近 0.4 m，像到镜面的距离又缩短 0.4 m，合计靠近 0.8 m。"
+  ]
+ ],
+ "bend": [
+  [
+   "光从空气斜射入水，折射光线向哪里偏？",
+   [
+    "远离法线",
+    "靠近法线",
+    "沿界面传播"
+   ],
+   1,
+   "比较空气侧和水侧的角度。",
+   "空气斜射入水时，折射角小于入射角。"
+  ],
+  [
+   "一束光从空气垂直射入水中，传播方向与速度怎样变化？",
+   [
+    "方向不变，速度变小",
+    "方向改变，速度不变",
+    "两者都不变"
+   ],
+   0,
+   "方向和传播速度要分开判断。",
+   "垂直入射时光不偏折，但光在水中的速度小于在空气中的速度。"
+  ],
+  [
+   "一条光路在空气中与法线成 50°，折射到水中与法线成 35°。让光沿原路从水中射回空气，入射角、折射角依次是多少？",
+   [
+    "35°、50°",
+    "50°、35°",
+    "55°、40°"
+   ],
+   0,
+   "倒过来看原来的光路。",
+   "折射光路可逆，原来的水侧折射角成为入射角，空气侧角成为折射角。"
+  ]
+ ],
+ "prism": [
+  [
+   "太阳光经三棱镜变成彩色光带，这种现象叫什么？",
+   [
+    "小孔成像",
+    "漫反射",
+    "色散"
+   ],
+   2,
+   "白光包含多种色光。",
+   "不同色光经过棱镜的偏折程度不同，白光因此发生色散。"
+  ],
+  [
+   "在常用玻璃三棱镜的色散实验中，红光和紫光相比，哪种偏折更明显？",
+   [
+    "紫光",
+    "红光",
+    "一样明显"
+   ],
+   0,
+   "观察色带两端相对于原方向的偏离。",
+   "普通玻璃对紫光的折射作用比对红光强，因此紫光偏折更明显。"
+  ],
+  [
+   "一个白色屏幕上原有等强的红、绿、蓝三束色光重叠，中央呈白色。遮住蓝光，再遮住绿光，中央依次呈什么色？",
+   [
+    "紫、绿",
+    "黄、红",
+    "青、蓝"
+   ],
+   1,
+   "屏幕上是色光相加。",
+   "红光与绿光叠加呈黄色，再遮住绿光后只剩红光。"
+  ]
+ ],
+ "lens": [
+  [
+   "中间厚、边缘薄的常见玻璃透镜叫什么？",
+   [
+    "凹透镜",
+    "凸透镜",
+    "平面镜"
+   ],
+   1,
+   "比较中央与边缘厚度。",
+   "在空气中，常见的凸透镜中间厚、边缘薄。"
+  ],
+  [
+   "平行于主光轴的光通过凹透镜后，哪几条线交于虚焦点？",
+   [
+    "实际折射光线",
+    "折射光线的反向延长线",
+    "入射的平行光线"
+   ],
+   1,
+   "观察发散光线的来向。",
+   "实际光线发散，它们的反向延长线交于入射侧的虚焦点。"
+  ],
+  [
+   "凸透镜光心在刻度 36 cm 处。左侧平行于主光轴的光在右侧 51 cm 处会聚。反向照入平行光，焦点在哪个刻度？",
+   [
+    "66 cm",
+    "15 cm",
+    "21 cm"
+   ],
+   2,
+   "先求焦距，再换到透镜另一侧。",
+   "焦距为 51−36＝15 cm，两侧焦距相同，左焦点在 36−15＝21 cm。"
+  ]
+ ],
+ "uses": [
+  [
+   "用放大镜正常近看文字时，看到怎样的像？",
+   [
+    "正立放大的虚像",
+    "倒立放大的实像",
+    "倒立缩小的实像"
+   ],
+   0,
+   "想一想能否直接把所见文字投到屏上。",
+   "文字在焦距以内，成正立、放大的虚像。"
+  ],
+  [
+   "投影仪的镜头在屏幕上形成放大的实像。物体应放在凸透镜的哪个位置？",
+   [
+    "一倍焦距以内",
+    "一倍与二倍焦距之间",
+    "二倍焦距以外"
+   ],
+   1,
+   "先判断像的虚实，再判断大小。",
+   "物距大于一倍焦距才能成实像，实像放大要求物距小于二倍焦距。"
+  ],
+  [
+   "相机拍摄的人走近镜头，物距仍大于二倍焦距。镜头焦距不变，要重新对焦，镜头与感光元件的距离及像的大小怎样变化？",
+   [
+    "距离不变，像变大",
+    "距离减小，像变小",
+    "距离增大，像变大"
+   ],
+   2,
+   "在凸透镜实像区域观察物体靠近时像的位置。",
+   "物体在焦点外靠近透镜时，清晰像离透镜更远，像也变大。"
+  ]
+ ],
+ "image": [
+  [
+   "物距恰好为凸透镜焦距的两倍，像和物体相比大小怎样？",
+   [
+    "等大",
+    "放大",
+    "缩小"
+   ],
+   0,
+   "观察二倍焦距处的光路。",
+   "物距等于二倍焦距时，像距也为二倍焦距，成倒立等大实像。"
+  ],
+  [
+   "焦距为 10 cm 的凸透镜，物距从 26 cm 减到 15 cm。像怎样变化？",
+   [
+    "放大实像变缩小实像",
+    "虚像变实像",
+    "缩小实像变成放大实像"
+   ],
+   2,
+   "比较两个物距和 20 cm 的关系。",
+   "26 cm 大于二倍焦距，15 cm 在一倍与二倍焦距之间，两者都在焦点外。"
+  ],
+  [
+   "物体离凸透镜 15 cm，另一侧 30 cm 处光屏上出现清晰像。把物体与光屏位置互换，透镜不动，会怎样？",
+   [
+    "仍清晰，像变为缩小实像",
+    "仍清晰，像仍放大",
+    "不能成像"
+   ],
+   0,
+   "从屏上原来的像点反向追踪光线。",
+   "光路可逆，物距和像距交换后仍成清晰像。此时像距 15 cm 小于物距 30 cm，像缩小。"
+  ]
+ ],
+ "eye": [
+  [
+   "眼球中相当于照相机感光元件的是哪部分？",
+   [
+    "视网膜",
+    "晶状体",
+    "瞳孔"
+   ],
+   0,
+   "寻找接收清晰像的位置。",
+   "晶状体等负责会聚光，像落在视网膜上。"
+  ],
+  [
+   "近视眼看远处时，平行光在视网膜前会聚，应借助哪类镜片？",
+   [
+    "凹透镜",
+    "凸透镜",
+    "平面镜"
+   ],
+   0,
+   "需要让光晚一些会聚。",
+   "凹透镜使光先发散一些，再经过眼内折射，焦点向后移。"
+  ],
+  [
+   "模型眼观察近物时，清晰像落在模拟视网膜的光屏后方。固定光屏，要使像回到屏上，应如何改变光路？",
+   [
+    "只降低光源亮度",
+    "先用凹透镜减弱会聚",
+    "先用凸透镜加强会聚"
+   ],
+   2,
+   "焦点需要向物体方向移动。",
+   "像在屏后，说明会聚作用不足。加入适当凸透镜可让光更早会聚，模拟远视矫正。"
+  ]
+ ],
+ "scope": [
+  [
+   "双凸透镜望远镜中，靠近远处目标的一端叫什么？",
+   [
+    "光屏",
+    "目镜",
+    "物镜"
+   ],
+   2,
+   "按靠近物体还是眼睛辨别。",
+   "物镜朝向目标，目镜靠近眼睛。"
+  ],
+  [
+   "用焦距 40 cm 的物镜与焦距 10 cm 的目镜组成望远镜，远处目标成像在两镜的公共焦面。镜间距约为多少？",
+   [
+    "4 cm",
+    "30 cm",
+    "50 cm"
+   ],
+   2,
+   "公共焦面位于两镜之间。",
+   "两镜间距约为两焦距之和，即 40＋10＝50 cm。"
+  ],
+  [
+   "按图中模型，视角放大倍数约等于物镜焦距除以目镜焦距。固定镜间距 50 cm，哪组焦距放大倍数最大？单位为 cm，物镜在前。",
+   [
+    "35 和 15",
+    "40 和 10",
+    "45 和 5"
+   ],
+   2,
+   "先核对焦距之和，再分别算比值。",
+   "三组焦距之和均为 50 cm，倍数分别为 9、4、约 2.33，因此 45 和 5 的组合最大。"
+  ]
+ ],
+ "mass": [
+  [
+   "把一团橡皮泥捏成小船，没有增减材料。质量怎样变化？",
+   [
+    "变大",
+    "不变",
+    "变小"
+   ],
+   1,
+   "物体所含物质的多少变了吗？",
+   "只改变形状，质量不变。"
+  ],
+  [
+   "天平平衡时，右盘有 20 g 和 5 g 的砝码，游码示数为 2.4 g。左盘物体质量是多少？",
+   [
+    "25 g",
+    "22.6 g",
+    "27.4 g"
+   ],
+   2,
+   "砝码与游码的示数要合并。",
+   "质量为 20＋5＋2.4＝27.4 g。"
+  ],
+  [
+   "空烧杯质量 42.6 g，加入水后总质量 98.4 g，倒出一部分后总质量 61.2 g。倒出水的质量是多少？",
+   [
+    "55.8 g",
+    "37.2 g",
+    "18.6 g"
+   ],
+   1,
+   "倒出前后哪部分质量相同？",
+   "两次总质量之差为 98.4−61.2＝37.2 g。杯子和剩余水在作差时抵消。"
+  ]
+ ],
+ "rho": [
+  [
+   "密度的国际单位是哪一个？",
+   [
+    "kg/m³",
+    "kg",
+    "m³"
+   ],
+   0,
+   "密度是质量除以体积。",
+   "质量用千克，体积用立方米，密度单位为千克每立方米。"
+  ],
+  [
+   "均匀金属块质量 81 g，体积 30 cm³。切去一半，剩下部分的密度是多少？",
+   [
+    "5.4 g/cm³",
+    "1.35 g/cm³",
+    "2.7 g/cm³"
+   ],
+   2,
+   "质量和体积同时减半。",
+   "原密度为 81÷30＝2.7 g/cm³，剩余部分的质量体积比不变。"
+  ],
+  [
+   "甲、乙两种实心材料的密度比为 3∶2，取甲乙样品的质量比为 3∶4。两样品的体积比是多少？",
+   [
+    "1∶2",
+    "9∶8",
+    "2∶1"
+   ],
+   0,
+   "由 V＝m/ρ，分别用质量除以密度。",
+   "体积比为（3÷3）∶（4÷2）＝1∶2。"
+  ]
+ ],
+ "lab": [
+  [
+   "量筒中水位从 40 mL 升至 57 mL，完全浸没且不吸水的石块体积是多少？",
+   [
+    "57 cm³",
+    "17 cm³",
+    "97 cm³"
+   ],
+   1,
+   "排开水的体积等于浸没物体的体积。",
+   "体积为 57−40＝17 mL，即 17 cm³。"
+  ],
+  [
+   "杯和盐水总质量为 138 g，倒入量筒 50 mL 后，杯与剩余盐水总质量为 83 g。盐水密度是多少？",
+   [
+    "1.1 g/cm³",
+    "1.66 g/cm³",
+    "2.76 g/cm³"
+   ],
+   0,
+   "量筒中的盐水质量要用差量求。",
+   "倒出 138−83＝55 g 盐水，体积为 50 cm³，密度为 55÷50＝1.1 g/cm³。"
+  ],
+  [
+   "石块称量准确，排水测体积时石块已浸没，但表面附有气泡。用读数计算的密度会怎样？",
+   [
+    "不变",
+    "偏大",
+    "偏小"
+   ],
+   2,
+   "气泡也会占据部分体积。",
+   "气泡使测得的排水体积偏大。质量不变，除以偏大的体积，密度就偏小。"
+  ]
+ ],
+ "hollow": [
+  [
+   "已知实心物体的体积和材料密度，用什么公式求质量？",
+   [
+    "m＝ρ/V",
+    "m＝ρV",
+    "m＝V/ρ"
+   ],
+   1,
+   "从 ρ＝m/V 变形。",
+   "等式两边同乘 V 得 m＝ρV。"
+  ],
+  [
+   "铝块外部体积为 100 cm³，质量为 216 g，铝的密度为 2.7 g/cm³。忽略空气质量，空腔体积是多少？",
+   [
+    "10 cm³",
+    "80 cm³",
+    "20 cm³"
+   ],
+   2,
+   "先算铝材料实际占据的体积。",
+   "材料体积为 216÷2.7＝80 cm³，空腔为 100−80＝20 cm³。"
+  ],
+  [
+   "外部体积 100 cm³ 的空心铝块质量 162 g，铝的密度为 2.7 g/cm³。向空腔注满密度为 1 g/cm³ 的水，忽略空气质量，总质量为多少？",
+   [
+    "222 g",
+    "202 g",
+    "262 g"
+   ],
+   1,
+   "先求空腔体积，再将水的质量加回。",
+   "铝材体积为 162÷2.7＝60 cm³。空腔 40 cm³ 可装 40 g 水，总质量为 162＋40＝202 g。"
+  ]
+ ]
+};
+for(const l of lessons)l.quiz=quizBank[l.id].map(([question,choices,key,hint,reason],i)=>({question,choices,key,hint,reason,id:l.id+'-'+i,level:['基础','巩固','提高'][i]}));
+book.questions=lessons.flatMap(l=>l.quiz);
+
+const teal='#00766e',orange='#af5c10',sky='#daebff',mint='#d7f3ed',purple='#7552c4',dark='#264674',pi=Math.PI;
+const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i));
+const trace=(pts,c,w=3)=>path('M'+pts.join('L'),'none',c,w);
+const dragX=(k,id=0)=>(i,dx,dy,v)=>({[id]:v[id]+dx/k}),dragY=(k,id=0)=>(i,dx,dy,v)=>({[id]:v[id]-dy/k});
+const arrow=(x,y,X,Y,c=blue,w=3)=>{let a=Math.atan2(Y-y,X-x);return line(x,y,X,Y,c,w)+poly([[X,Y],...[.42,-.42].map(t=>[X-12*Math.cos(a+t),Y-12*Math.sin(a+t)])],c)};
+const unit=(label,a,b,v,u='',step=1)=>control(label,a,b,v,step,'',u);
+function experiment(id,controls,hint,draw,opts={}){
+ (labs[id]??=[]).push(variant(opts.label||'',controls,hint,opts.rule||'',draw,opts.anim||0,opts.time||6,!!opts.once))
+}
+const head=(a,b)=>tag(142,36,a,blue,218)+tag(398,36,b,teal,218);
+const timeIn=(max,v,step=.02)=>unit('经过时间',0,max,v,' s',step);
+const car=(x,y,c=blue)=>`<g transform="translate(${x} ${y})">${path('M-31 -9v-13l10 -2 10 -14h24l11 14 10 4v11Z',c)+path('M-16 -24l8 -10h7v10Zm19 0v-10h8l8 10Z',sky)+rect(25,-19,8,5,'#ffe192',2)+[-18,19].map(k=>circle(k,-8,8,ink)+circle(k,-8,3,'white')).join('')}</g>`;
+const plotP=(x,y,w,h,xl,yl)=>arrow(x,y,x+w,y,muted,1.6)+arrow(x,y,x,y-h,muted,1.6)+tx(x+8,y-h-15,yl,muted,16)+tx(x+w-26,y+46,xl,muted,16);
+experiment('pendulum',[timeIn(6,0),unit('右摆长度',25,100,81,' cm')],'先预测，再点自动演示比较两个摆',([t,l])=>{
+ const T=n=>2*pi*Math.sqrt(n/980);
+ let s=rect(47,31,446,12,dark,6)+list(2,i=>{
+  const x=149+242*i,n=i?l:49,L=n*1.98,k=2*pi*t/T(n),a=.18*Math.cos(k),X=x+L*Math.sin(a),Y=44+L*Math.cos(a),c=i?green:blue;
+  return line(x,44,x,255,grid,2,'5 5')+trace(seq(41,j=>[x+L*Math.sin(.009*j-.18),44+L*Math.cos(.009*j-.18)]),c+'70',2)+line(x,44,X,Y,ink,2)+circle(x,43,5,gold)+circle(X+2,Y+6,18,'#10285614')+circle(X,Y,17,c,dark,1)+circle(X-5,Y-6,5,'#ffffff9c')+tx(x+72,79,n+' cm',c,18)+tx(x,275,(i?'乙':'甲')+' · 已完成 '+Math.floor(t/T(n))+' 次',ink,17)+tx(x,304,'周期 ≈ '+fmt(T(n))+' s',i?teal:blue,18)
+ });
+ return frame(s,l===49?'两个摆同步':l>49?'甲摆得更快':'乙摆得更快','同一地点 · 相同摆球 · 小角度')
+},{time:6,once:true});
+experiment('ruler',[unit('铅笔末端',3,9,7.36,' cm',.01)],'拖动笔尖，注意起点不在零刻度',([v])=>{
+ let x=45+50*v,y=167;
+ let s=rect(29,y,484,80,'#ffe8ae',6,'#c28e38')+list(91,i=>line(45+i*5,y,45+i*5,y+(i%10?i%5?13:23:34),ink,1.2)+(i%10?'':tx(45+i*5,y+51,i/10,ink,17)))+tx(465,229,'cm',orange,14);
+ s+=rect(105,127,x-135,30,blue,3)+rect(106,128,15,28,'#fa906f',2)+rect(121,127,9,30,'#a8c9dd')+poly([[x-30,127],[x,142],[x-30,157]],'#e9b582')+line(105,95,105,172,teal,2,'4 3')+line(x,95,x,172,blue,2,'4 3')+handle(x,142,0,blue)+tx(105,77,'1.20',teal)+tx(x,77,v.toFixed(2),blue)+tx(270,288,'分度值 1 mm　·　估读到 0.1 mm',muted,17);
+ return frame(s,'长度 ＝ 末读数 − 初读数',v.toFixed(2)+' − 1.20 ＝ '+(v-1.2).toFixed(2)+' cm',dragX(50))
+},{label:'刻度尺'});
+experiment('ruler',[unit('完整摆动次数',1,30,10)],'比较测一次与累计计时的差别',([n])=>frame(head('累计 '+n+' 次','总时间 '+fmt(n*1.4)+' s')+circle(270,187,109,'white',dark,4)+list(60,i=>{let a=pi*i/30,r=i%5?103:94;return line(270+r*Math.sin(a),187-r*Math.cos(a),270+108*Math.sin(a),187-108*Math.cos(a),dark,2)})+line(270,187,270+87*Math.sin(n*1.4*pi/30),187-87*Math.cos(n*1.4*pi/30),red,4)+circle(270,187,6,ink)+tag(270,231,fmt(n*1.4)+' s',teal,100),'一次用时 ＝ 总时间 ÷ 次数','总计时若偏差 0.2 s，每次约差 '+fmt(.2/n,3)+' s'),{label:'累计计时',rule:'测几十次完整摆动的总时间，再除以次数，能减小一次启停误差对单次结果的影响。这里假设每次摆动用时 1.4 s。'});
+experiment('move',[timeIn(5,1.5,.05),unit('乙车速度',0,12,8,' m/s')],'让两车同速，再把乙车调慢',([t,v])=>{
+ let s=head('甲车 8 m/s','乙车 '+v+' m/s')+list(2,i=>rect(18,110+94*i,504,64,'#e1eaf1',8)+line(29,155+94*i,510,155+94*i,'white',3,'13 11')+car(70+6.6*t*(i?v:8),154+i*94,i?green:blue));
+ s+=list(7,i=>tx(70+i*66,293,i*10,muted,16))+tx(503,293,'m',muted,16);
+ return frame(s,v===8?'两车相对静止':v>8?'乙相对甲向前运动':'乙相对甲向后运动','两车相距 '+fmt(Math.abs(v-8)*t)+' m')
+},{once:true});
+experiment('speed',[timeIn(10,6,.1),unit('速度',1,10,6,' m/s')],'改变速度，比较图线的倾斜程度',([t,v])=>{
+ const x=75+t*39,y=263-1.7*t*v;
+ return frame(plotP(75,263,413,190,'时间/s','路程/m')+list(5,i=>line(75,263-34*(i+1),465,263-34*(i+1),grid,1)+tx(49,263-34*(i+1),(i+1)*20,muted,14))+list(6,i=>tx(75+i*78,283,i*2,muted,15))+line(75,263,465,263-17*v,blue,3)+line(x,263,x,y,gold,2,'4 4')+line(75,y,x,y,gold,2,'4 4')+handle(x,y,0,green)+tag(300,33,'已走 '+fmt(t*v)+' m',teal,185),'s ＝ vt ＝ '+fmt(t*v)+' m',v+' m/s ＝ '+fmt(3.6*v)+' km/h',dragX(39))
+});
+experiment('track',[timeIn(4,2.8,.01)],'看小车通过中点时，时间过半了吗',([t])=>{
+ const p=(t/4)**2,h=4/Math.sqrt(2);
+ let s=head('路程 '+fmt(p*100)+' cm','时间 '+t.toFixed(2)+' s')+line(54,121,486,229,dark,6)+poly([[54,127],[486,235],[54,235]],'#c7e3ea')+
+ `<g transform="translate(${54+432*p} ${117+108*p}) rotate(14.04)">${car(0,0)}</g>`+
+ [0,.5,1].map((r,i)=>line(54+432*r,119+108*r,54+432*r,246,teal,1.5,'5 4')+tx(54+432*r,264,i*50+' cm',ink,16)+tx(54+432*r,293,t>=4*Math.sqrt(r)?fmt(4*Math.sqrt(r))+' s':'待到达',teal,16)).join('');
+ return frame(s,'全程 100 cm ÷ 4 s','前半程约 '+fmt(50/h,1)+'，后半程约 '+fmt(50/(4-h),1)+' cm/s')
+},{time:4,once:true});
+experiment('sound',[unit('慢放时间',0,12,3,' ms',.05)],'观察橙色粒子和向右移动的疏密变化',([t])=>{
+ let s=head('振动方向 ↔','声波传播方向 →')+rect(32+6*Math.sin(t*pi/2),97,16,150,blue,5);
+ s+=list(37,i=>list(7,j=>circle(64+12*i+6*Math.sin((t-i*.42)*pi/2),106+j*22,i===15?5:3.5,i===15?gold:teal)));
+ return frame(s+tx(270,291,'空气中的疏密波 · 慢放示意',muted,17),'传播距离 ＝ 声速 × 时间','空气中约传播 '+fmt(.34*t,3)+' m')
+},{time:9});
+const wave=(a,f,y=171)=>trace(seq(381,i=>[54+432*i/380,y-a*Math.sin(2*pi*f*.01*i/380)]),blue,3);
+experiment('pitch',[unit('频率',100,800,300,' Hz',10),unit('振幅',10,90,55,' 格')],'先固定振幅，再只改变频率',([f,a])=>frame(head('频率 '+f+' Hz','振幅 '+a+' 格')+list(11,i=>line(54+i*43.2,76,54+i*43.2,266,grid,1)+tx(54+i*43.2,283,i,muted,15))+line(54,171,486,171,muted,1.5)+wave(a,f)+tx(270,312,'时间 / ms',muted,16),'10 ms 内振动 '+fmt(f/100)+' 次','频率越高，音调越高'));
+experiment('sonar',[unit('水深',75,300,225,' m'),unit('发声后',0,.4,.08,' s',.002)],'跟随声脉冲，找出回到船底的时刻',([h,t])=>{
+ let y=89+h*.66,d=Math.max(0,h-Math.abs(h-1500*t));
+ let s=rect(26,89,488,y-89,'#c1eaff')+line(26,y,514,y,orange,5)+line(26,89,514,89,blue,2)+path('M202 63h136l-30 26h-80Z',dark)+rect(245,35,55,28,green,4)+line(270,89,270,y,teal,2,'6 5')+circle(270,89+d*.66,8,gold,'white',2)+tx(128,(89+y)/2,h+' m',ink)+tx(408,53,t*1500>=2*h?'已收到':t*1500>=h?'返回中':'下行中',teal);
+ return frame(s,'水深 ＝ 声速 × 往返时间 ÷ 2','声速 1500 m/s，往返 '+fmt(2*h/1500,4)+' s')
+},{anim:1,once:true});
+function barrier(level,loss,room){
+ const out=level-loss;
+ let s=head('声源侧 '+level+' dB','接收侧 '+out+' dB')+path('M48 152h24l38-30v100l-38-30H48Z',dark)+list(4,i=>path('M'+(125+i*26)+' 125q35 47 0 94','none',gold,3))+rect(248,87,32,182,deepBlue,4)+list(4,i=>path('M'+(302+i*22)+' 125q35 47 0 94','none',teal,Math.max(.6,4-loss*.1)))+rect(420,111,76,130,ink,12)+rect(430,128,56,49,mint,4)+tx(458,152,out,teal,22)+circle(458,209,10,gold)+tx(270,300,room?'模型墙体 · 模拟读数':'传播路径 · 模拟读数',muted,18);
+ return frame(s,'声级降低 '+loss+' dB','接收处为 '+out+' dB')
+}
+const deepBlue='#4682bb';
+experiment('noise',[unit('原声级',55,95,80,' dB'),unit('屏障降噪量',0,30,16,' dB')],'固定声源，调节屏障的降噪量',([v,k])=>barrier(v,k,false),{anim:1});
+experiment('room',[unit('隔音板层数',0,4,2),unit('门缝宽度',0,10,2,' mm')],'先把门缝调至 0，再逐层加板',([n,g])=>barrier(80,Math.round((10+5*n)/(1+g*.2)),true),{rule:'固定声源与测点，先只改变板层数，再固定板层数改变门缝，比较内外声级差。这里用假设数据模拟漏声，实际效果需要实测。'});
+
+function thermometer(t,lo,hi,x=181){
+ const Y=v=>282-224*(v-lo)/(hi-lo),c=t<0?blue:red;
+ return rect(x-10,35,20,264,'white',10,ink,2)+rect(x-5,Y(t),10,299-Y(t),c,5)+circle(x,297,19,c,ink,2)+list(51,i=>line(x+12,Y(lo+(hi-lo)*i/50),x+(i%5?20:30),Y(lo+(hi-lo)*i/50),muted,1.4)+(i%5?'':tx(x+54,Y(lo+(hi-lo)*i/50),fmt(lo+(hi-lo)*i/50),muted,15)));
+}
+experiment('temp',[unit('液柱示数',-20,30,-6,' ℃')],'拖动液柱左边的圆点，注意零刻度',([t])=>{
+ const y=282-4.48*(t+20);
+ return frame(thermometer(t,-20,30)+line(114,y,193,y,gold,2,'4 3')+handle(114,y,0)+tag(377,119,'分度值 1 ℃',teal,160)+tx(377,186,fmt(t)+' ℃',t<0?blue:red,37)+tx(377,233,t===0?'零摄氏度':t<0?'零下':'零上',muted),t===0?'冰水混合物的温度':t>0?'高于 0 ℃':'低于 0 ℃','当前示数 '+fmt(t)+' ℃',dragY(4.48))
+});
+function thermal(t,boiling,cool){
+ let x=v=>78+33*v,Y=v=>boiling?267-1.9*v:179-3.8*v;
+ const a=boiling?[[0,20],[8,100],[12,100]]:[[0,-20],[3,0],[9,0],[12,20]];
+ const T=v=>(boiling?Math.min(100,20+v*10):Math.min(0,(v-3)*20/3)+Math.max(0,(v-9)*20/3))*(cool?-1:1);
+ let s=plotP(78,270,416,212,'时间/min','温度/℃')+list(7,i=>tx(x(i*2),288,i*2,muted,15))+list(boiling?5:5,i=>{
+ const n=boiling?20+i*20:i*10-20;
+ return line(78,Y(n),474,Y(n),grid,1)+tx(49,Y(n),fmt(n),muted,15)
+ });
+ s+=trace(a.map(([i])=>[x(i),Y(T(i))]),blue,3.6)+line(x(t),270,x(t),Y(T(t)),gold,1.7,'4 4')+handle(x(t),Y(T(t)),0,gold);
+ const state=boiling?t<8?'升温':'持续沸腾':t<=3?(cool?'水':'冰'):t>=9?(cool?'冰':'水'):'冰水共存';
+ return frame(s+tag(303,35,state+'　'+fmt(T(t),1)+' ℃',teal,222),'第 '+t+' 分钟 · '+state,(cool?'持续放热':'持续吸热')+((boiling?t>=8:t>=3&&t<9)?'，温度不变':cool?'，温度降低':'，温度升高'),dragX(33))
+}
+for(let i=0;i<2;i++)experiment('melt',[unit('实验时间',0,12,5,' min',.1)],'拖动橙点，关注水平段的物态',([t])=>thermal(t,false,i),{label:i?'水凝固':'冰熔化',once:true,time:9});
+experiment('boil',[unit('加热时间',0,12,6,' min',.1)],'继续加热到第 10 分钟，看示数',([t])=>thermal(t,true,false),{once:true});
+const cup=(x,y,w,h,f,c='#86cffa')=>rect(x,y+h-f,w,f,c,3)+path(`M${x} ${y}v${h}h${w}v-${h}`,'none',dark,3)+line(x,y+h-f,x+w,y+h-f,blue,2);
+experiment('boil',[unit('液面宽度',60,200,125,' 格'),unit('空气流动',1,5,2,' 级')],'固定一个条件，再比较另一个',([w,v])=>{
+ const count=Math.round(w*(v+1)/26);
+ return frame(cup(270-w/2,177,w,112,83)+list(count,i=>circle(270-w*.45+(i*37%97)/97*w*.9,180-(i*23%110),4,blue))+tx(270,34,'相同水温 · 相同时长',teal),'蒸发趋势示意','逸出标记 '+count+' 个')
+},{label:'蒸发',rule:'在温度、湿度等条件相同时，液面面积越大、液面上方空气流动越快，蒸发通常越快。小点仅作趋势示意。'});
+labs.boil[0].label='沸腾';
+for(let k=0;k<2;k++)experiment('frost',[unit('变化进度',0,100,42,' %')],'跟踪粒子在两种状态间的变化',([p])=>{
+ let s=head('固态','气态')+arrow(...(k?[343,176,196,176]:[196,176,343,176]),k?blue:gold)+tx(270,67,k?'放热':'吸热',k?blue:orange)+rect(38,78,147,200,sky,14)+rect(355,78,147,200,mint,14);
+ s+=list(36,i=>{let t=Math.min(1,Math.max(0,((k?100-p:p)*.51-i)/16));return circle((59+21*(i%6))*(1-t)+(369+((i*71)%121))*t,(124+21*Math.floor(i/6))*(1-t)+(94+(i*43)%170)*t,7,blue,'white',1)});
+ return frame(s+tx(270,309,'粒子分布示意 · 不经过液态',muted,17),k?'凝华 · 气态 → 固态':'升华 · 固态 → 气态',k?'水蒸气凝华成霜':'冰冻的衣服也能晾干')
+},{label:k?'凝华':'升华',once:true,hint:''});
+experiment('kitchen',[unit('锅盖温度',20,80,38,' ℃')],'把锅盖降到露点以下，观察水滴',([t])=>{
+ let n=Math.ceil(Math.max(0,60-t)/2);
+ let s=head('设露点为 60 ℃','锅盖 '+t+' ℃')+cup(121,109,298,171,58)+rect(106,89,328,17,dark,8)+rect(239,67,62,24,dark,8)+list(3,i=>arrow(184+86*i,204,184+86*i,146,'#7eb4cd',2));
+ s+=list(n,i=>circle(138+13.6*(i*7%20),111+i%4*5,4+i%4,blue))+tx(270,303,'液态水 → 水蒸气 → 小水滴',teal,17);
+ return frame(s,'低于露点时出现凝露',n?'盖下出现液滴 · 数量为示意':'尚未形成明显液滴')
+});
+
+const dotted=(x,y,X,Y,c=muted)=>line(x,y,X,Y,c,1.6,'5 5');
+function ray(x,y,X,Y,c=gold){
+ return line(x,y,X,Y,c,2.6)+arrow(x,y,x+(X-x)*.59,y+(Y-y)*.59,c,2.6)
+}
+experiment('straight',[unit('孔到屏的距离',5,30,20,' cm'),unit('物到孔的距离',10,25,18,' cm')],'保持物距不动，向右拖动光屏',([v,u])=>{
+ const x=226-8*u,X=226+8*v,h=39*v/u;
+ let s=line(226,39,226,165,dark,8)+line(226,175,226,301,dark,8)+line(X,35,X,305,teal,5)+arrow(x,209,x,131,blue,5)+arrow(X,170-h,X,170+h,red,5)+ray(x,131,X,170+h)+ray(x,209,X,170-h)+tx(226,18,'小孔')+tx(x,102,'物体',blue,17)+tx(X,18,'光屏',teal,17)+handle(X,304,0);
+ return frame(s,'像高与物高之比 '+equals(v/u),'倒立、'+(v===u?'等大':v>u?'放大':'缩小')+'的实像',dragX(8))
+});
+function interfaceRay(i,bend,reverse=false){
+ const r=bend?Math.asin(Math.sin(i*deg)/1.33)/deg:i;
+ const A=[270-135*Math.sin(i*deg),169-135*Math.cos(i*deg)],B=[270+135*Math.sin(r*deg),169+(bend?1:-1)*135*Math.cos(r*deg)];
+ 
+ let s=rect(27,169,486,bend?137:15,bend?sky:'#b3c8d2',4)+line(27,169,513,169,teal,3)+dotted(270,26,270,310)+tx(306,24,'法线',muted,15);
+ const arc=(a,b,c)=>{let t=seq(32,j=>(a+(b-a)*j/31)*deg);return trace(t.map(v=>[270+43*Math.sin(v),169-43*Math.cos(v)]),c,2.5)};
+ s+=arc(-i,0,blue)+arc(bend?180:0,bend?180-r:r,gold);
+ let V=[270,169];s+=reverse?ray(...B,...V,blue)+ray(...V,...A,orange):ray(...A,...V,blue)+ray(...V,...B,orange);
+ s+=tx(76,57,fmt(i,1)+'°',reverse?orange:blue)+tx(464,bend?240:57,fmt(r,1)+'°',reverse?blue:orange)+tx(75,145,'空气',muted,16)+tx(75,206,bend?'水':'平面镜',muted,16);
+ if(!bend)s+=tag(270,257,'两线夹角 '+2*i+'°',ink,185);
+ s+=handle(...A,0,blue);
+ return frame(s,bend?'空气侧 '+i+'° · 水侧 '+fmt(r,1)+'°':'入射角 ＝ 反射角 ＝ '+i+'°',i===0?'垂直入射':bend?reverse?'出射光远离法线':'折射光靠近法线':'两角都从法线量起',(id,dx,dy)=>[Math.atan2(Math.max(0,270-A[0]-dx),Math.max(0,169-A[1]-dy))/deg])
+}
+experiment('bounce',[unit('入射角',0,80,42,'°')],'拖动蓝点，比较法线两侧的光路',([i])=>interfaceRay(i,false));
+for(let j=0;j<2;j++)experiment('bend',[unit('空气侧角度',0,80,52,'°')],'切换方向，看看光路是否重合',([i])=>interfaceRay(i,true,j),{label:j?'水 → 空气':'空气 → 水'});
+experiment('mirror',[unit('物体到镜面',1,10,6,' m')],'拖动物体，比较镜子两边的距离',([u])=>{
+ const x=270-21*u,X=540-x;
+ let s=rect(270,32,238,252,'#ddedfa66',3)+line(270,26,270,296,dark,6)+tx(270,315,'镜面',muted,17)+arrow(x,223,x,114,blue,5)+arrow(X,223,X,114,green,5)+dotted(x,223,X,223);
+ for(let h of [133,176])s+=ray(x,114,270,h)+ray(270,h,x,2*h-114)+dotted(270,h,X,114,orange);
+ s+=handle(x,114,0,blue)+tx(x,80,'物',blue)+tx(X,80,'像',teal)+tx((x+270)/2-18,260,u+' m',blue,16)+tx((X+270)/2+18,260,u+' m',teal,16);
+ return frame(s,'物像间距 '+2*u+' m','虚线是反射光线的反向延长线',dragX(-21))
+});
+experiment('prism',[unit('屏到棱镜的距离',5,25,19,' cm')],'移动右侧光屏，比较色带的宽度',([d])=>{
+ let X=288+8*d;
+ let s=rect(16,28,508,277,'#142d49',16)+poly([[148,253],[232,55],[316,253]],'#a9efff55','#b1e3ff',2)+ray(38,130,200,130,'white')+line(X,77,X,285,'white',5);
+ const colors=['#ff5047','#ff9d35','#ffea64','#7fdb72','#4bcbf2','#7c88ff','#cc85ff'];
+ colors.forEach((c,i)=>{let y=140+i*2,a=232+(y-55)*84/198;s+=line(200,130,a,y,c,2)+line(a,y,X,y+(X-a)*(.1+i*.075),c,3)});
+ return frame(s+tx(103,101,'白光','white',17)+tx(231,282,'三棱镜','white',17)+tx(X,57,'光屏','white',17),'白光由多种色光组成','红光偏折较小，紫光偏折较大')
+},{label:'三棱镜'});
+experiment('prism',[unit('红光强度',0,255,230),unit('绿光强度',0,255,230),unit('蓝光强度',0,255,0)],'把三种色光都调到最大',([r,g,b])=>{
+ let s=rect(27,20,486,300,'#101d31',18)+'<g style="isolation:isolate">'+[[224,139,r,0,0],[316,139,0,g,0],[270,219,0,0,b]].map(([x,y,...color])=>`<circle cx="${x}" cy="${y}" r="86" style="mix-blend-mode:screen" fill="rgb(${color.join(',')})"/>`).join('')+'</g>';
+ return frame(s,'红、绿、蓝色光叠加',r===g&&g===b?r===0?'无光':r===255?'中央呈白色':'中央呈灰色':'观察中央重叠区域')
+},{label:'三色光',rule:'红、绿、蓝是色光的三原色。红光和绿光叠加可呈黄色，三种色光等强度叠加可呈白色。这里用屏幕的 RGB 通道模拟。'});
+function glass(x,y,h,convex=true){
+ let q=h*.18;
+ return path(convex?`M${x} ${y-h}q${q*2} ${h} 0 ${h*2}q${-2*q} ${-h} 0 ${-2*h}`:`M${x-q} ${y-h}h${2*q}q${-1.45*q} ${h} 0 ${h*2}h${-2*q}q${1.45*q} ${-h} 0 ${-h*2}`,'#58c9ef47','#278bb2',2);
+}
+for(let k=0;k<2;k++)experiment('lens',[unit('焦距大小',8,22,14,' cm')],'比较平行光穿过透镜后的方向',([f])=>{
+ let s=dotted(25,170,515,170)+glass(270,170,104,!k);
+ for(let h of [-54,-27,0,27,54]){
+  s+=ray(36,170+h,270,170+h,blue)+ray(270,170+h,270+f*10,170+(k?2:0)*h);
+  if(k)s+=dotted(270,170+h,270-f*10,170,orange)
+ }
+ s+=circle(270+(k?-1:1)*f*10,170,5,red)+tx(270+(k?-1:1)*f*10,199,'F',red)+tx(270,308,k?'凹透镜 · 发散':'凸透镜 · 会聚',teal);
+ return frame(s,'焦距大小 '+f+' cm',k?'反向延长线交于虚焦点':'平行光会聚于焦点')
+},{label:k?'凹透镜':'凸透镜'});
+function imaging(u){
+ const f=10,v=u===f?null:f*u/(u-f),m=v===null?null:-v/u;
+ const k=Math.min(6.1,217/Math.max(u,Math.abs(v||0),20)),X=270-k*u,x=270+k*(v||0),y=165,h=Math.min(51,112/Math.max(1,Math.abs(m||0))),Y=y-h*(m||0);
+ let s=dotted(16,y,524,y)+glass(270,y,117);
+ s+=[-2,-1,1,2].map(j=>circle(270+10*j*k,y,3,ink)+tx(270+10*j*k,y+16,Math.abs(j)===1?'F':'2F',muted,13)).join('');
+ const end=v===null?489:v>0?x:270+Math.min(200,2*k*u);
+ const H1=y-h+h*(end-270)/(k*f),H2=y+h*(end-270)/(k*u);
+ s+=ray(X,y-h,270,y-h,orange)+ray(270,y-h,end,H1,orange)+ray(X,y-h,270,y,green)+ray(270,y,end,H2,green);
+ if(v<0)s+=dotted(270,y-h,x,Y,orange)+dotted(270,y,x,Y,green);
+ if(v!==null)s+=arrow(x,y,x,Y,red,4);
+ s+=arrow(X,y,X,y-h,blue,4)+tx(75,26,'蓝色为物',blue,17)+tx(461,26,v?'红色为像':'出射光平行',red,17)+tx(270,313,'焦距 10 cm · 画面自动缩放',muted,16);
+ return frame(s,!v?'物在焦点上':(v<0?'正立虚像':'倒立实像')+' · '+(u===20?'等大':u>20?'缩小':'放大'),v?'像到透镜 '+equals(Math.abs(v))+' cm':'有限距离处不能成像')
+}
+experiment('image',[unit('物距',4,36,26,' cm')],'依次试试 20、15、10、6 cm',([u])=>imaging(u),{time:12});
+experiment('uses',[unit('应用编号',1,3,1)],'切换相机、投影仪和放大镜',([i])=>{
+ const a=imaging([30,15,6][i-1]);return frame(a.s,['照相机','投影仪','放大镜'][i-1],a.formula)
+});
+for(let j=0;j<2;j++)experiment('eye',[unit('镜片作用强度',0,100,35,' %')],'慢慢调到 100%，观察焦点的位置',([t])=>{
+ const X=448+(j?54:-58)*(1-t/100);
+ let s=circle(322,166,126,'#fdf0dc',orange,2)+glass(229,166,75)+glass(145,166,85,!!j)+dotted(24,166,514,166);
+ for(let h of [-41,41]){
+  const y=166+h,mid=y+(j?-1:1)*h*.39*t/100;
+  s+=ray(25,j?166+h*.4:y,145,y,blue)+line(145,y,229,mid,blue,2)+ray(229,mid,X,166,orange)
+ }
+ s+=line(448,137,448,195,red,4)+circle(X,166,5,green)+tx(145,57,j?'凸透镜':'凹透镜',blue,17)+tx(445,110,'视网膜',red,16)+tx(284,315,'示意光路 · 强度为相对值',muted,16);
+ return frame(s,t===100?'成像在视网膜上':'成像在视网膜'+(j?'后':'前'),j?'远视眼看近处':'近视眼看远处')
+},{label:j?'远视矫正':'近视矫正'});
+experiment('scope',[unit('物镜焦距',20,50,35,' cm'),unit('目镜焦距',5,15,10,' cm')],'观察两个焦点怎样重合',([a,b])=>{
+ const x=86+350*a/(a+b);
+ let s=dotted(25,168,515,168)+glass(86,168,101)+glass(436,168,62)+tx(86,43,'物镜',blue)+tx(436,82,'目镜',teal)+tx(x,140,'F',orange)+circle(x,168,5,gold);
+ for(let j of [-1,1])s+=arrow(18,168+66*j,86,168+66*j,blue)+ray(86,168+66*j,436,168-66*j*b/a)+arrow(436,168-66*j*b/a,512,168-66*j*b/a,green);
+ return frame(s+tx(270,296,'镜间距 '+(a+b)+' cm · 光路按比例缩放',muted,17),'视角放大倍数 '+equals(a/b),'物镜焦距 ÷ 目镜焦距')
+});
+
+experiment('mass',[unit('右盘砝码',10,30,20,' g',5),unit('游码',0,5,1.2,' g',.2)],'先选砝码，再小幅移动游码',([w,v])=>{
+ const d=(23.4-w-v)*3,yl=109+d,yr=109-d;
+ const pan=(x,y)=>line(x,y,x-69,y+99,muted)+line(x,y,x+69,y+99,muted)+rect(x-76,y+97,152,9,dark,4);
+ let s=poly([[270,105],[232,296],[308,296]],'#7bc9bc',teal)+rect(177,289,186,13,dark,6)+line(105,yl,435,yr,dark,7)+line(270,109,270-d*.8,42,red,3)+line(270,24,270,40,ink)+circle(270,109,8,gold)+pan(105,yl)+pan(435,yr);
+ s+=rect(71,yl+43,68,54,blue,4)+tx(105,yl+70,'?', 'white',26)+rect(399,yr+53,72,44,gold,4)+rect(424,yr+42,22,12,gold,3)+tx(435,yr+75,w+' g',ink,17);
+ s+=list(26,i=>line(282+5.6*i,109-d*(12+5.6*i)/165,282+5.6*i,109-d*(12+5.6*i)/165+(i%5?8:15),muted,1));
+ s+=rect(277+28*v,95-d*(12+28*v)/165,11,28,green,2)+tag(270,251,'游码 '+v.toFixed(1)+' g',teal,134);
+ return frame(s,Math.abs(d)<.01?'平衡 · 质量 23.4 g':d>0?'左盘偏重':'右盘偏重','砝码与游码合计 '+fmt(w+v)+' g')
+},{anim:1});
+experiment('rho',[unit('体积',5,50,30,' cm³'),unit('密度',.5,3,2.7,' g/cm³',.1)],'拖动图上圆点，观察质量体积比',([v,r])=>{
+ const x=81+7.8*v,y=275-1.45*v*r;
+ let s=plotP(81,275,422,236,'体积/cm³','质量/g')+list(6,i=>tx(81+i*78,291,i*10,muted,14)+(i?tx(54,275-i*43.5,i*30,muted,14)+line(81,275-i*43.5,471,275-i*43.5,grid,1):''))+line(81,275,471,275-1.45*50*r,blue,3)+dotted(x,275,x,y)+dotted(81,y,x,y)+handle(x,y,0)+tag(256,36,'质量 '+fmt(v*r)+' g',teal,176);
+ return frame(s,'ρ ＝ m / V ＝ '+r+' g/cm³',fmt(r*1000)+' kg/m³',dragX(7.8))
+});
+function cylinder(x,v,label,rock=0){
+ const y=276-2.08*v;
+ let s=cup(x-47,54,94,222,276-y)+rect(x-61,277,122,8,dark,4);
+ if(rock)s+=circle(x-8,239,Math.sqrt(rock)*5.7,'#616e90',ink,2);
+ s+=list(21,i=>line(x+47,276-10.4*i,x+(i%4?37:23),276-10.4*i,ink,1.3)+(i%4?'':tx(x+66,276-10.4*i,i*5,muted,13)));
+ return s+tx(x,30,label,ink,17)+tx(x,308,v+' mL',blue);
+}
+experiment('lab',[unit('初始水量',40,65,50,' mL'),unit('放入后水位上升量',10,30,20,' mL')],'观察两次液面读数的差',([v,d])=>frame(cylinder(125,v,'放入前')+cylinder(390,v+d,'放入后',d)+arrow(228,165,290,165,teal),'体积 '+d+' cm³ · 质量 54 g','密度 '+equals(54/d)+' g/cm³'),{label:'固体排水',anim:1,rule:'选择质量相同、体积不同的实心样品，让它完全浸没。两次水量读数之差就是样品的体积。这里每个样品的质量均为 54 g。'});
+experiment('lab',[unit('倒出体积',10,80,50,' mL')],'对照倒出前后两次称量',([v])=>{
+ const m=145-1.1*v;
+ return frame(cylinder(390,v,'量筒内液体')+cup(62,86,153,156,1.4*(100-v))+tag(139,46,'原总质量 145 g',teal,178)+rect(37,242,207,58,dark,10)+tx(140,271,fmt(m)+' g','white',23),'倒出质量 '+fmt(145-m)+' g','ρ ＝ '+fmt(145-m)+' ÷ '+v+' ＝ 1.1 g/cm³')
+},{label:'液体差量'});
+experiment('hollow',[unit('铝块总质量',27,270,162,' g',2.7)],'减小质量，看空腔如何变化',([m])=>{
+ const vol=100-m/2.7,a=217*Math.cbrt(Math.max(0,vol/100)),x=180,y=171;
+ let s=rect(71,62,217,217,'#78b4da',5,dark,3)+rect(x-a/2,y-a/2,a,a,'white',1,muted,1.5)+tx(180,307,'立方体剖面示意',muted,17)+tag(404,94,'外部 100 cm³',blue,174)+tag(404,169,'铝材 '+fmt(m/2.7)+' cm³',teal,174)+tag(404,244,'空腔 '+fmt(vol)+' cm³',orange,174);
+ return frame(s,'铝的密度 2.7 g/cm³',vol<.001?'恰好实心':'空腔体积 '+fmt(vol)+' cm³')
+});
+
+// 章节、书签与测验仅在本机保存
+const storageKey='roam.physics.pep8.v1',lastKey='roam.physics.last';
+let state={saved:[],done:[]},local=true,initial='pendulum';
+try{
+ const v=JSON.parse(localStorage.getItem(storageKey));
+ if(v && Array.isArray(v.saved)&&Array.isArray(v.done))state=v;
+ initial=localStorage.getItem(lastKey)||'pendulum';
+}catch{local=false}
+function persist(){try{localStorage.setItem(storageKey,JSON.stringify(state))}catch{local=false}}
+let current,mode,lab,values,plot,animation=null,drag=null,toastTimer;
+const graph=$('graph');
+document.querySelectorAll('[data-i]').forEach(el=>el.innerHTML=icon(el.dataset.i));
+$('scenery').innerHTML=panorama();
+function announce(t){$('notice').textContent=t;$('notice').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('notice').classList.remove('show'),2000)}
+function updateProgress(){
+ const list=current.book.questions,done=list.filter(x=>state.done.includes(x.id)).length;
+ $('progress').innerHTML=`<div class="sectionTitle"><span>本册小测进度</span><b>${done} / ${list.length} 题</b></div><div class="track"><div style="width:${done*100/list.length}%"></div></div>`;
+}
+function toggleMenu(open){document.body.classList.toggle('open',open);$('shade').hidden=!open;$('menu').setAttribute('aria-expanded',open)}
+$('menu').onclick=()=>toggleMenu(true);
+$('closeMenu').onclick=$('shade').onclick=()=>toggleMenu(false);
+function bookmark(){
+ const yes=state.saved.includes(current.id),tip=yes?'取消收藏':'收藏本节';
+ $('star').innerHTML=icon('star',22);$('star').title=tip;$('star').setAttribute('aria-label',tip);$('star').setAttribute('aria-pressed',yes);$('star').classList.toggle('on',yes);
+}
+$('star').onclick=()=>{
+ const id=current.id,yes=state.saved.includes(id);
+ if(yes)state.saved=state.saved.filter(v=>v!==id);else state.saved.push(id);
+ persist();bookmark();announce(yes?'已取消收藏':local?'已加入我的收藏':'已在本次浏览中收藏');
+};
+function go(id,history=true){
+ const l=lessons.find(x=>x.id===id)||lessons[0],changed=current?.ch!==l.ch||current?.book!==l.book;
+ const {book}=l,{chapters}=book;
+ try{localStorage.setItem(lastKey,l.id)}catch{local=false}
+ document.body.dataset.book=book.code;
+ if(history && location.hash!=='#'+l.id)location.hash=l.id;
+ if($('modal').open)$('modal').close();
+ toggleMenu(false);expand(false);
+ current=l;
+ const [name,start,goal,overview,sections]=chapters[l.ch],end=(chapters[l.ch+1]?.[1]||book.end+1)-1;
+ document.title=`${l.title} · 物理漫游｜人教版${book.name}`;
+ $('chapterNo').innerHTML=`<span>${name==='开启科学探究之旅'?'导入':'第'+cn[l.ch]+'章'}</span>${icon('book',16)} 教材 ${start}–${end} 页`;
+ $('chapterTitle').textContent=name;$('goal').textContent=goal;
+ $('chapters').innerHTML=chapters.map(([name],i)=>`<button class="chapter ${i===l.ch?'active':''}" ${i===l.ch?'aria-current="true"':''} data-go="${chapters[i][4][0][2]}">${badge(book.badges[i])}<span class="info"><small>${name==='开启科学探究之旅'?'导入':'第'+cn[i]+'章'}</small>${name}</span>${icon('right',16)}</button>`).join('');
+ const siblings=book.lessons.filter(x=>x.ch===l.ch);
+ $('tabs').classList.toggle('many',sections.length>3);
+ const brief={...shortTitles};
+ $('tabs').innerHTML=siblings.map(x=>`<button data-go="${x.id}" class="${x===l?'active':''}" ${x===l?'aria-current="page"':''} title="教材第 ${x.page} 页 · ${x.title}"><b>${x.num}</b> ${''}${brief[x.id]||x.title}</button>`).join('');
+ $('ref').innerHTML=icon('book',16)+'教材第 '+l.page+' 页';
+ $('summary').innerHTML=`<p>${overview}</p>`+siblings.map(x=>`<div class="point"><button data-go="${x.id}">${x.num}　${x.title}　·　第 ${x.page} 页 ${icon('right',15)}</button><p>${x.note}</p><small>易错提醒　${x.trap}</small></div>`).join('');
+ const index=book.lessons.indexOf(l);
+ for(const [dir,v] of [['prev',-1],['next',1]]){
+  const el=$(dir),x=book.lessons[index+v];
+  el.style.visibility=x?'visible':'hidden';
+  el.innerHTML=x?(v===1?'下一节　'+x.title+icon('right',16):icon('left',16)+'上一节　'+x.title):'';
+  el.onclick=()=>x&&go(x.id);
+ }
+ setMode(0);bookmark();updateProgress();quiz();extra(false);
+ if(changed||scrollY>130)scrollTo({top:0,behavior:'instant'});
+}
+window.onhashchange=()=>{const id=location.hash.slice(1)||initial;if(id!==current.id)go(id,false)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
+let audioCtx,activeTone;
+async function listen(){
+ stop();
+ try{
+  audioCtx??=new (window.AudioContext||window.webkitAudioContext)();
+  await audioCtx.resume();
+  if(current.id!=='pitch')return;
+  if(activeTone)activeTone.stop();
+  const osc=audioCtx.createOscillator(),vol=audioCtx.createGain(),now=audioCtx.currentTime,amplitude=values[1]/1100;
+  osc.frequency.value=values[0];
+  vol.gain.setValueAtTime(0,now);vol.gain.linearRampToValueAtTime(amplitude,now+.04);
+  vol.gain.setValueAtTime(amplitude,now+.75);vol.gain.linearRampToValueAtTime(0,now+.85);
+  osc.connect(vol);vol.connect(audioCtx.destination);activeTone=osc;
+  osc.onended=()=>{if(activeTone===osc)activeTone=null;osc.disconnect();vol.disconnect()};
+  osc.start();osc.stop(now+.86);
+ }catch{announce('请检查浏览器是否允许播放声音')}
+}
+function setMode(index){
+ if(activeTone){activeTone.stop();activeTone=null}
+ stop();drag=null;mode=index;const items=labs[current.id];lab=items[index];
+ $('mode').innerHTML=items.length>1?items.map((m,i)=>`<button class="${i===index?'active':''}" aria-pressed="${i===index}">${m.label}</button>`).join(''):'';
+ Array.from($('mode').children).forEach((b,i)=>b.onclick=()=>setMode(i));
+ if(current.id==='pitch'){
+  $('mode').innerHTML='<button class="active" id="listen">♫ 试听当前声音</button>';
+  $('listen').onclick=listen;
+ }
+ $('rule').textContent=lab.rule||current.note;
+ $('hint').innerHTML=icon('hand',17)+lab.hint;
+ graph.setAttribute('viewBox','0 0 540 340');
+ graph.setAttribute('aria-label',current.title+'。'+(lab.rule||current.note));
+ values=lab.controls.map(c=>c.value);
+ $('controls').innerHTML=lab.controls.map((c,i)=>{
+  const colors=i?[green,'#007761','#e0f7f0']:[blue,'#2369cc','#eaf2ff'];
+  return `<label style="--color:${colors[0]};--deep:${colors[1]};--tint:${colors[2]}"><span class="cHead"><span>${c.label} <em>${c.symbol}</em></span><output id="value${i}"></output></span><input id="range${i}" type="range" min="${c.min}" max="${c.max}" step="${c.step}" value="${c.value}" aria-label="${c.label} ${c.symbol}"></label>`;
+ }).join('');
+ lab.controls.forEach((c,i)=>{
+  const el=$('range'+i);
+  el.onpointerdown=stop;el.oninput=()=>{stop();values[i]=el.valueAsNumber;draw()};
+ });
+ draw();
+}
+function bound(i,x){
+ const c=lab.controls[i];
+ return +Math.min(c.max,Math.max(c.min,c.min+c.step*Math.round((x-c.min)/c.step))).toFixed(6)
+}
+function draw(){
+ lab.controls.forEach((c,i)=>{
+  $('value'+i).textContent=fmt(values[i])+c.unit;
+  const el=$('range'+i);
+  el.value=values[i];el.style.setProperty('--pct',100*(values[i]-c.min)/(c.max-c.min)+'%');
+ });
+ plot=lab.draw(values);graph.innerHTML=plot.s;
+ for(const [k,str] of [['math',plot.formula],['numbers',plot.numbers]]){
+  $(k).innerHTML=str;$(k).classList.toggle('small',$(k).textContent.length>(k==='math'?12:$(k).querySelector('.hyp')?24:17)||/[一-龥]/.test($(k).textContent)&&k==='math');
+ }
+}
+function cursor(e,m){return new DOMPoint(e.clientX,e.clientY).matrixTransform(m)}
+graph.addEventListener('pointerdown',e=>{
+ const target=e.target.closest('[data-drag]');
+ if(!target||!plot.drag||drag)return;
+ e.preventDefault();stop();
+ const m=graph.getScreenCTM().inverse();
+ drag={m,p:cursor(e,m),values:values.slice(),id:+target.dataset.drag,control:plot.drag,pointer:e.pointerId};
+ graph.setPointerCapture(e.pointerId);graph.classList.add('dragging');
+});
+graph.addEventListener('pointermove',e=>{
+ if(!drag||drag.pointer!==e.pointerId)return;
+ const t=cursor(e,drag.m),v=drag.control(drag.id,t.x-drag.p.x,t.y-drag.p.y,drag.values);
+ for(const [i,x] of Object.entries(v))values[i]=bound(i,x);
+ draw();
+});
+graph.addEventListener('lostpointercapture',()=>{drag=null;graph.classList.remove('dragging')});
+function playLabel(){
+ $('play').innerHTML=animation===null?icon('play',16)+'自动演示':icon('pause',16)+'暂停演示';
+ $('play').setAttribute('aria-pressed',animation!==null);
+}
+function stop(){
+ if(animation!==null)cancelAnimationFrame(animation);
+ animation=null;playLabel();
+}
+$('play').onclick=()=>{
+ if(animation!==null){stop();return}
+ const i=lab.anim,{min,max}=lab.controls[i];
+ if(values[i]===max&&lab.once)values[i]=min;
+ const f=(values[i]-min)/(max-min),start=performance.now();
+ const tick=now=>{
+  let t=f+(now-start)/(1000*lab.seconds);
+  const last=t>=1&&lab.once;
+  t=last?1:1-Math.abs(t%2-1);
+  const v=bound(i,min+(max-min)*t);
+  if(v!==values[i]||last){values[i]=v;draw()}
+  if(last)stop();else animation=requestAnimationFrame(tick);
+ };
+ draw();animation=requestAnimationFrame(tick);playLabel();
+};
+$('reset').onclick=()=>{stop();lab.refresh?.();values=lab.controls.map(c=>c.value);draw()};
+function expand(on){
+ $('lab').classList.toggle('big',on);
+ $('zoom').innerHTML=icon(on?'shrink':'expand',18);
+ $('zoom').title=on?'退出放大（Esc）':'放大演示';$('zoom').setAttribute('aria-label',$('zoom').title);
+}
+$('zoom').onclick=()=>expand(!$('lab').classList.contains('big'));
+function extra(summary){
+ $('quizTab').classList.toggle('active',!summary);$('mapTab').classList.toggle('active',summary);$('summary').hidden=!summary;$('practice').hidden=summary;
+}
+$('quizTab').onclick=()=>extra(false);$('mapTab').onclick=()=>extra(true);
+function quiz(){
+ const questions=current.quiz,root=$('practice'),passed=q=>state.done.includes(q.id);
+ root.innerHTML=`<div class="quizInfo"><div id="quizCount" aria-live="polite"></div><button id="redo" title="清空本节选项，保留已答对记录">${icon('reset',15)}重新练习</button></div>`+
+  questions.map((q,n)=>`<section class="exercise" data-tier="${n}" aria-labelledby="level${n} question${n}">
+   <div class="qhead"><h3 id="level${n}"><span>${n+1}</span>${q.level}</h3><span class="passed"></span></div>
+   <p class="prompt" id="question${n}">${q.question}</p>
+   <div class="answers" role="group" aria-labelledby="question${n}">${q.choices.map((a,i)=>`<button aria-pressed="false"><b>${'ABC'[i]}</b><span>${a}</span></button>`).join('')}</div>
+   <div class="feedback" role="status"></div>
+  </section>`).join('');
+ const cards=Array.from(root.querySelectorAll('.exercise'));
+ function count(){
+  const done=questions.filter(passed).length;
+  $('quizCount').innerHTML=`<span>本节已答对 <b>${done} / 3</b> 题</span><span class="quizDots" aria-hidden="true">${questions.map(q=>`<i class="${passed(q)?'solved':''}"></i>`).join('')}</span>`;
+ }
+ count();
+ $('redo').onclick=()=>{
+  quiz(); $('practice').scrollIntoView({block:'start'});$('practice').querySelector('.answers button').focus({preventScroll:true});
+  announce('已清空本节选项，保留答对记录');
+ };
+ cards.forEach((card,n)=>{
+  const q=questions[n],status=card.querySelector('.passed'),feedback=card.querySelector('.feedback'),options=Array.from(card.querySelectorAll('.answers button'));
+  status.textContent=passed(q)?'已答对 ✓':'';
+  options.forEach((button,i)=>button.onclick=()=>{
+   const ok=q.key===i;
+   options.forEach(el=>{el.className='';el.setAttribute('aria-pressed',el===button)});
+   button.className=ok?'correct':'wrong';
+   feedback.classList.toggle('ok',ok);
+   const explanation=`<b>答案 ${'ABC'[q.key]}</b>　${q.reason}`;
+   feedback.innerHTML=ok?`<b>答对了！</b> ${q.reason}`:`<b>再想一想</b>　${q.hint}<details><summary>查看解析</summary><p>${explanation}</p></details>`;
+   if(ok&&!passed(q)){
+    state.done.push(q.id);persist();updateProgress();count();
+    if(current.book.questions.every(passed))announce('恭喜完成'+current.book.name+'全部小测！');
+    else if(questions.every(passed))announce('本节三题全部答对！');
+   }
+   status.textContent=ok?'已答对 ✓':passed(q)?'曾答对 · 再试试':'再试试';
+   status.classList.toggle('retry',!ok);
+  });
+ });
+}
+function showModal(title,html){
+ stop();$('dialogTitle').textContent=title;$('dialogBody').innerHTML=html;$('modal').showModal();
+}
+function search(saved=false){
+ showModal(saved?'我的收藏':'搜索知识点',(saved?'':'<input id="query" type="search" aria-label="搜索知识点" placeholder="试试“密度”“折射”或小节编号">')+'<div class="results" id="results"></div>');
+ const listResults=(text='')=>{
+  const items=lessons.filter(l=>saved?state.saved.includes(l.id):[l.book.name,l.title,l.chapter,l.num,l.note,l.trap,...l.quiz.map(q=>q.question),...labs[l.id].map(v=>v.rule+v.label)].join(' ').toLowerCase().includes(text.trim().toLowerCase())).sort((a,b)=>Number(b.book===current.book)-Number(a.book===current.book));
+  $('results').innerHTML=items.length?items.map(l=>`<button data-go="${l.id}">${l.num}　${l.title}<small>${l.book.name} · ${l.page} 页</small></button>`).join(''):(saved?'点击小节旁的星标，把想回看的内容收藏到这里。':'没有找到相关小节，请试试其他关键词。');
+ };
+ listResults();
+ if(!saved){$('query').focus();$('query').oninput=e=>listResults(e.target.value);$('query').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)$('results').querySelector('button')?.click()}}
+}
+$('saved').onclick=()=>search(true);$('search').onclick=()=>search();
+$('help').onclick=()=>showModal('如何使用物理漫游',`<p><b>选一节课</b>　从目录进入章节。用 Ctrl K 搜索全册知识点。</p><p><b>动手实验</b>　拖动滑块或图中的圆点，观察等式与图形。也可以点击“自动演示”。按 Esc 退出放大。</p><p><b>巩固知识</b>　每节按基础、巩固、提高各练一题。答错时可以先看提示，也可以展开解析。“重新练习”会清空当前选项，保留答对记录。点“本章梳理”可查看方法和易错点。</p><p>${local?'收藏、小测进度和上次浏览的小节保存在当前浏览器本地，清除浏览数据后会丢失。':'此浏览器未启用本地存储，收藏和进度仅在本次浏览中有效。'}</p><p>依据人教版《物理》八年级上册编写。页码按各册印刷页标注，实验数据用于演示，数值按需取近似值。</p>`);
+$('close').onclick=()=>$('modal').close();
+$('modal').addEventListener('click',e=>{if(e.target===$('modal')){const b=e.target.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)$('modal').close()}});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&!$('modal').open){expand(false);toggleMenu(false)}
+ if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(!$('modal').open)search()}
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+go(location.hash.slice(1)||initial,false);
+
+</script>
+</body>
+</html>
